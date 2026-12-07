@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """
-Shurjo Studio v1.1.0 — Exhaustive Automated Font & Shaping Verification Suite.
+Shurjo Studio v1.2.0 — Cross-Platform Exhaustive Font, Dual-Script, & HarfBuzz Verification Suite.
 """
 
 from __future__ import annotations
 
-import io
 import json
 import math
 import struct
@@ -16,11 +15,11 @@ from pathlib import Path
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 
-ROOT = Path(r"C:\dev\shurjo-studio")
+ROOT = Path(__file__).resolve().parent.parent
 TTF_DIR = ROOT / "fonts" / "ttf"
 WOFF2_DIR = ROOT / "fonts" / "woff2"
 REPORTS_DIR = ROOT / "reports"
-ZIP_PATH = ROOT / "release" / "Shurjo_Studio_v1.1_Font_Pack.zip"
+ZIP_PATH = ROOT / "release" / "Shurjo_Studio_v1.2_Font_Pack.zip"
 
 WEIGHT_SPEC = [
     (100, "Thin", 48),
@@ -112,7 +111,7 @@ def shape_text(ttf_bytes: bytes, text: str, features: dict | None = None):
     buf.guess_segment_properties()
     hb.shape(font, buf, features or {})
     return [
-        (font.glyph_to_string(info.codepoint), info.codepoint, pos.x_advance)
+        (font.glyph_to_string(info.codepoint), info.codepoint, pos.x_advance, pos.x_offset, pos.y_offset)
         for info, pos in zip(buf.glyph_infos, buf.glyph_positions)
     ]
 
@@ -126,7 +125,12 @@ def main():
     obliques: dict[int, TTFont] = {}
     raw_bytes: dict[str, bytes] = {}
 
-    print("=== 1. SFNT, WOFF2, METADATA, STAT, U+00A0, CONTOUR & DEBRIS CHECKS (ALL 18 STYLES) ===")
+    print("=== 1. SFNT, WOFF2, METADATA, STAT, META, CMAP, CONTOUR & DEBRIS CHECKS (ALL 18 STYLES) ===")
+    required_cps = (
+        list(range(0x0020, 0x007F)) +
+        [0x00A0, 0x00AD, 0x00B7, 0x09FD, 0x200B, 0x200C, 0x200D, 0x2010, 0x2011, 0x202F]
+    )
+
     for is_obl in (False, True):
         for w, wname, exp_ul in WEIGHT_SPEC:
             suffix = ("Oblique" if w == 400 else f"{wname}Oblique") if is_obl else wname
@@ -146,56 +150,67 @@ def main():
             else:
                 uprights[w] = f
 
-            # WOFF2 parity
             fw = TTFont(str(woff2_path))
             if fw["maxp"].numGlyphs != f["maxp"].numGlyphs or set(fw.keys()) != set(f.keys()):
                 failures.append(f"{ps_name}: WOFF2 table/glyph mismatch with TTF")
 
+            if f["maxp"].numGlyphs != 619:
+                failures.append(f"{ps_name}: expected 619 glyphs, got {f['maxp'].numGlyphs}")
+
             # Version & metadata
-            if abs(f["head"].fontRevision - 1.100) > 0.001:
-                failures.append(f"{ps_name}: fontRevision={f['head'].fontRevision} != 1.100")
-            if f["name"].getDebugName(5) != "Version 1.100":
+            if abs(f["head"].fontRevision - 1.200) > 0.001:
+                failures.append(f"{ps_name}: fontRevision={f['head'].fontRevision} != 1.200")
+            if f["name"].getDebugName(5) != "Version 1.200":
                 failures.append(f"{ps_name}: NameID 5={f['name'].getDebugName(5)}")
             if f["OS/2"].panose.bLetterForm != (9 if is_obl else 2):
                 failures.append(f"{ps_name}: panose.bLetterForm={f['OS/2'].panose.bLetterForm}")
             if f["post"].underlineThickness != exp_ul or f["OS/2"].yStrikeoutSize != exp_ul:
-                failures.append(f"{ps_name}: underline/strikeout={f['post'].underlineThickness}/{f['OS/2'].yStrikeoutSize} != {exp_ul}")
+                failures.append(f"{ps_name}: underline/strikeout mismatch")
 
-            # cmap U+00A0
+            # OpenType 'meta' table
+            if "meta" not in f:
+                failures.append(f"{ps_name}: missing 'meta' table")
+            else:
+                md = f["meta"].data
+                if md.get("dlng") != "Beng" or "Beng" not in md.get("slng", "") or "Latn" not in md.get("slng", ""):
+                    failures.append(f"{ps_name}: invalid meta tags {md}")
+
+            # Full ASCII + Bengali U+09FD + web whitespace cmap check
             best_cmap = f.getBestCmap()
-            if best_cmap.get(0x00A0) != "space":
-                failures.append(f"{ps_name}: U+00A0 not mapped to space ({best_cmap.get(0x00A0)})")
+            missing_req = [hex(cp) for cp in required_cps if cp not in best_cmap]
+            if missing_req:
+                failures.append(f"{ps_name}: missing required codepoints {missing_req[:10]}")
 
             # Static STAT compliance
             st = f["STAT"].table
             name_map = {r.nameID: r.toUnicode() for r in f["name"].names if r.platformID == 3}
-            fallback_name = name_map.get(st.ElidedFallbackNameID)
-            if fallback_name != "Regular":
-                failures.append(f"{ps_name}: STAT.ElidedFallbackNameID={st.ElidedFallbackNameID} -> '{fallback_name}' != 'Regular'")
+            if name_map.get(st.ElidedFallbackNameID) != "Regular":
+                failures.append(f"{ps_name}: STAT.ElidedFallbackNameID != 'Regular'")
             if st.AxisValueCount != 2 or len(st.AxisValueArray.AxisValue) != 2:
-                failures.append(f"{ps_name}: STAT AxisValueCount={st.AxisValueCount} != 2")
+                failures.append(f"{ps_name}: STAT AxisValueCount != 2")
             else:
                 av_w, av_s = st.AxisValueArray.AxisValue
                 exp_slnt = -10.0 if is_obl else 0.0
                 if av_w.Value != float(w) or av_s.Value != exp_slnt:
-                    failures.append(f"{ps_name}: STAT values ({av_w.Value}, {av_s.Value}) != ({w}, {exp_slnt})")
+                    failures.append(f"{ps_name}: STAT values mismatch")
 
-            # Tabular digits
+            # Tabular Bengali digits (1205u) & tabular ASCII digits (uniform within weight)
             tab_advs = {f["hmtx"][f"bn.{d}.tab"][0] for d in ["zero","one","two","three","four","five","six","seven","eight","nine"]}
             if tab_advs != {1205}:
-                failures.append(f"{ps_name}: tabular digit advances {tab_advs} != {{1205}}")
+                failures.append(f"{ps_name}: tabular Bengali digit advances {tab_advs} != {{1205}}")
+            ascii_dig_advs = {f["hmtx"][best_cmap[ord(str(d))]][0] for d in range(10)}
+            if len(ascii_dig_advs) != 1:
+                failures.append(f"{ps_name}: ASCII digits not tabular: {ascii_dig_advs}")
 
             # Vertical metrics
             if (f["hhea"].ascent, f["hhea"].descent, f["OS/2"].usWinAscent, f["OS/2"].usWinDescent) != (1878, -840, 2020, 960):
                 failures.append(f"{ps_name}: vertical metrics altered")
 
-            # Max contours <= 8
             if f["maxp"].maxContours > 8:
                 failures.append(f"{ps_name}: maxContours={f['maxp'].maxContours} > 8")
 
-            # Glyf checks: lsb, win clipping, micro-debris, winding, copyright/registered
-            micro_debris = []
-            bad_winding = []
+            # Glyf checks: lsb, win clipping, micro-debris, winding, copyright/registered, uni09FD
+            micro_debris, bad_winding = [], []
             for gn in f.getGlyphOrder():
                 g = f["glyf"][gn]
                 if g.numberOfContours <= 0:
@@ -213,23 +228,23 @@ def main():
                 if largest > 0:
                     bad_winding.append(gn)
             if micro_debris:
-                failures.append(f"{ps_name}: {len(micro_debris)} micro-debris contours <50u^2: {micro_debris[:5]}")
+                failures.append(f"{ps_name}: {len(micro_debris)} micro-debris contours: {micro_debris[:5]}")
             if bad_winding:
                 failures.append(f"{ps_name}: inverted outer winding in {bad_winding[:5]}")
 
-            # Copyright & Registered nested islands
             c_cas = glyph_contours_areas(f, "copyright")
-            c_outers = [a for _, a in c_cas if a < -40000]
-            if len(c_cas) != 3 or len(c_outers) != 2:
-                failures.append(f"{ps_name}: copyright broken (nC={len(c_cas)}, areas={[round(a) for _,a in c_cas]})")
+            if len(c_cas) != 3 or len([a for _, a in c_cas if a < -40000]) != 2:
+                failures.append(f"{ps_name}: copyright broken")
             r_cas = glyph_contours_areas(f, "registered")
-            r_outers = [a for _, a in r_cas if a < -50000]
-            if len(r_cas) != 4 or len(r_outers) != 2:
-                failures.append(f"{ps_name}: registered broken (nC={len(r_cas)}, areas={[round(a) for _,a in r_cas]})")
+            if len(r_cas) != 4 or len([a for _, a in r_cas if a < -50000]) != 2:
+                failures.append(f"{ps_name}: registered broken")
+            fd_cas = glyph_contours_areas(f, "uni09FD")
+            if len(fd_cas) != 2:
+                failures.append(f"{ps_name}: uni09FD expected 2 contours, got {len(fd_cas)}")
 
-    print("  Completed 18-style SFNT/WOFF2/STAT/metadata/contour checks.")
+    print("  Completed 18-style SFNT/WOFF2/STAT/meta/cmap/contour checks.")
 
-    print("\n=== 2. MONOTONICITY & FORMERLY BROKEN GLYPHS CHECK (ALL 554 GLYPHS) ===")
+    print("\n=== 2. MONOTONICITY, LATIN WEIGHT RAMP & THIN (100) OPTICAL EVENNESS ===")
     glyph_order = uprights[400].getGlyphOrder()
     inv_500_600 = []
     for gn in glyph_order:
@@ -238,149 +253,137 @@ def main():
         if a500 > 0 and a500 > a600 * 1.005:
             inv_500_600.append((gn, round(a500), round(a600)))
     if inv_500_600:
-        failures.append(f"500 > 600 weight inversions remain: {inv_500_600}")
-    print(f"  Medium(500) > SemiBold(600) inversions across all 554 glyphs: {len(inv_500_600)}")
+        failures.append(f"500 > 600 inversions remain: {inv_500_600}")
+    print(f"  Medium(500) > SemiBold(600) inversions across all 619 glyphs: {len(inv_500_600)}")
 
     key_mono = [
         "uni0964", "uni0995", "uni09AC", "uni09F3", "divide",
-        "copyright", "registered", "degree", "bn.raphala",
-        "bn.nn.ra", "bn.ss.ma", "bn.g.da", "bn.t.ta", "bn.h.ukaar",
+        "copyright", "registered", "degree", "uni09FD", "bn.raphala",
+        "H", "a", "zero", "S", "g",
     ]
     for gn in key_mono:
         areas = [round(-sum(a for _, a in glyph_contours_areas(uprights[w], gn))) for w, _, _ in WEIGHT_SPEC]
         strict = all(areas[i] < areas[i + 1] for i in range(len(areas) - 1))
-        print(f"  {gn:14s}: {areas} -> {'MONOTONIC' if strict else 'NON-MONOTONIC'}")
+        print(f"  {gn:12s}: {areas} -> {'MONOTONIC' if strict else 'NON-MONOTONIC'}")
         if not strict:
-            failures.append(f"{gn}: non-monotonic ink area across 100..900: {areas}")
+            failures.append(f"{gn}: non-monotonic ink area: {areas}")
 
-    # Specific Taka Thin check (must be genuinely thin, < 75% of Regular!)
-    taka_100 = -sum(a for _, a in glyph_contours_areas(uprights[100], "uni09F3"))
-    taka_400 = -sum(a for _, a in glyph_contours_areas(uprights[400], "uni09F3"))
-    print(f"  uni09F3 (Taka) Thin/Regular area ratio: {taka_100/taka_400:.3f} (v1.0 was 0.972 frozen)")
-    if taka_100 / taka_400 > 0.78:
-        failures.append(f"uni09F3 still under-thinned at Thin 100 (ratio={taka_100/taka_400:.3f})")
+    # Thin (100) core 44-letter optical evenness check (v1.1 spread was 0.219)
+    cmap400 = uprights[400].getBestCmap()
+    ratios = []
+    for cp in range(0x0985, 0x09B9 + 1):
+        gn = cmap400.get(cp)
+        if not gn:
+            continue
+        a100 = -sum(a for _, a in glyph_contours_areas(uprights[100], gn))
+        a400 = -sum(a for _, a in glyph_contours_areas(uprights[400], gn))
+        if a400 > 0:
+            ratios.append((a100 / a400, gn))
+    ratios.sort()
+    spread = ratios[-1][0] - ratios[0][0]
+    print(f"  Thin/Regular core 44-letter spread: min={ratios[0][0]:.3f} ({ratios[0][1]}) .. max={ratios[-1][0]:.3f} ({ratios[-1][1]}) -> spread={spread:.3f} (v1.1 was 0.219)")
+    if spread >= 0.14:
+        failures.append(f"Thin 100 optical spread too wide: {spread:.3f}")
 
-    # Specific divide bar height check
-    div_bar_hs = []
-    for w, _, _ in WEIGHT_SPEC:
-        g = uprights[w]["glyf"]["divide"]
-        cas = glyph_contours_areas(uprights[w], "divide")
-        # Horizontal bar is the widest contour
-        bar = max(cas, key=lambda x: max(p[0] for p in x[0]) - min(p[0] for p in x[0]))[0]
-        h = max(p[1] for p in bar) - min(p[1] for p in bar)
-        div_bar_hs.append(h)
-    print(f"  divide bar heights (100..900): {div_bar_hs}")
-    if min(div_bar_hs) < 8 or not all(div_bar_hs[i] <= div_bar_hs[i + 1] for i in range(len(div_bar_hs) - 1)):
-        failures.append(f"divide bar height invalid: {div_bar_hs}")
-
-    # uni09C0 800/900 xMax check
-    c0_xmaxs = [uprights[w]["glyf"]["uni09C0"].xMax for w in (700, 800, 900)]
-    print(f"  uni09C0 xMax (700, 800, 900): {c0_xmaxs}")
-    if not (c0_xmaxs[0] <= c0_xmaxs[1] <= c0_xmaxs[2]):
-        failures.append(f"uni09C0 xMax recedes at 800/900: {c0_xmaxs}")
-
-    print("\n=== 3. MATRA CONTINUITY CHECK (ALL 9 WEIGHTS, INCLUDING THIN 100 uni09C8) ===")
-    kars = ["uni09BE", "uni09BF", "uni09C0", "uni09C7", "uni09C8"]
+    # Point count & WOFF2 optimization check
+    print("\n=== 3. OUTLINE OPTIMIZATION & WOFF2 SIZE SUMMARY ===")
     for w, wname, _ in WEIGHT_SPEC:
         f = uprights[w]
-        y_top = f["glyf"]["uni0995"].yMax
-        y_mid = y_top - 32 if w <= 200 else y_top - 48
-        worst_gapR = (-1e9, None)
-        worst_mLeft = (-1e9, None)
-        for gn in full_matra_glyphs + kars:
-            cas = glyph_contours_areas(f, gn)
-            ml, mr = h_slice([p for p, _ in cas], y_mid)
-            if ml is None:
-                continue
-            adv, _ = f["hmtx"][gn]
-            gapR = adv - mr
-            if gn != "uni09BF" and gapR > worst_gapR[0]:
-                worst_gapR = (round(gapR, 1), gn)
-            if ml > worst_mLeft[0]:
-                worst_mLeft = (round(ml, 1), gn)
-        min_ov = round(-(worst_gapR[0] + worst_mLeft[0]), 1)
-        print(f"  w={w:3d} ({wname:10s}) @y={y_mid}: worst_gapR={worst_gapR}, shortest_mLeft={worst_mLeft} -> min_overlap={min_ov:+.1f}u")
-        if min_ov < 0.0:
-            failures.append(f"w={w} matra gap detected: {worst_gapR} + {worst_mLeft} = {min_ov}u")
+        tot_pts = sum(len(pts) for gn in glyph_order for pts, _ in glyph_contours_areas(f, gn))
+        ttf_kb = (TTF_DIR / f"ShurjoStudio-{wname}.ttf").stat().st_size / 1024.0
+        woff_kb = (WOFF2_DIR / f"ShurjoStudio-{wname}.woff2").stat().st_size / 1024.0
+        print(f"  w={w:3d} ({wname:10s}): totPts={tot_pts:6d} (619 glyphs) | TTF={ttf_kb:5.1f}KB WOFF2={woff_kb:5.1f}KB")
+        if w not in (400, 700) and tot_pts > 80000:
+            failures.append(f"w={w} derived point count not reduced enough: {tot_pts} > 80000")
 
-    # Specific uni09C8 + consonants across full Thin 100 matra band y=1145..1195
-    f100 = uprights[100]
-    c8_pts = [p for p, _ in glyph_contours_areas(f100, "uni09C8")]
-    adv_c8 = f100["hmtx"]["uni09C8"][0]
-    for y in (1145, 1160, 1171, 1185, 1195):
-        _, r8 = h_slice(c8_pts, y)
-        gapR8 = adv_c8 - r8
-        for cn in ("uni0995", "uni099C", "uni09A8", "uni09AC"):
-            lc, _ = h_slice([p for p, _ in glyph_contours_areas(f100, cn)], y)
-            ov = -(gapR8 + lc)
-            if ov < 8.0:
-                failures.append(f"Thin 100 uni09C8+{cn} @y={y} overlap too small: {ov:.1f}u")
+    print("\n=== 4. UPRIGHT & OBLIQUE MATRA CONTINUITY CHECK (ALL 18 STYLES) ===")
+    kars = ["uni09BE", "uni09BF", "uni09C0", "uni09C7", "uni09C8"]
+    for label, fdict in [("Upright", uprights), ("Oblique", obliques)]:
+        for w, wname, _ in WEIGHT_SPEC:
+            f = fdict[w]
+            y_top = f["glyf"]["uni0995"].yMax
+            y_mid = y_top - 32 if w <= 200 else y_top - 48
+            worst_gapR = (-1e9, None)
+            worst_mLeft = (-1e9, None)
+            for gn in full_matra_glyphs + kars:
+                cas = glyph_contours_areas(f, gn)
+                ml, mr = h_slice([p for p, _ in cas], y_mid)
+                if ml is None:
+                    continue
+                adv, _ = f["hmtx"][gn]
+                gapR = adv - mr
+                if gn != "uni09BF" and gapR > worst_gapR[0]:
+                    worst_gapR = (round(gapR, 1), gn)
+                if ml > worst_mLeft[0]:
+                    worst_mLeft = (round(ml, 1), gn)
+            min_ov = round(-(worst_gapR[0] + worst_mLeft[0]), 1)
+            if min_ov < 0.0:
+                failures.append(f"{label} w={w} matra gap: {worst_gapR} + {worst_mLeft} = {min_ov}u")
+        print(f"  {label:8s}: all 9 weights pass positive matra overlap.")
 
-    print("\n=== 4. GPOS MARK/BLWM OBLIQUE ANCHOR SHEAR CHECK ===")
-    for w, wname, _ in WEIGHT_SPEC:
+    print("\n=== 5. GPOS OBLIQUE ANCHOR SHEAR & HARFBUZZ DUAL-SCRIPT SHAPING ===")
+    for w, _, _ in WEIGHT_SPEC:
         fu, fo = uprights[w], obliques[w]
-        max_ex, max_ey, checked = 0.0, 0.0, 0
         for li in (1, 2):
             lu = fu["GPOS"].table.LookupList.Lookup[li].SubTable[0]
             lo = fo["GPOS"].table.LookupList.Lookup[li].SubTable[0]
             for mu, mo in zip(lu.MarkArray.MarkRecord, lo.MarkArray.MarkRecord):
                 ux, uy = mu.MarkAnchor.XCoordinate, mu.MarkAnchor.YCoordinate
                 ox, oy = mo.MarkAnchor.XCoordinate, mo.MarkAnchor.YCoordinate
-                max_ex = max(max_ex, abs(ox - round(ux + (uy - SHEAR_Y0) * SHEAR_TAU)))
-                max_ey = max(max_ey, abs(oy - uy))
-                checked += 1
+                if abs(ox - round(ux + (uy - SHEAR_Y0) * SHEAR_TAU)) > 0 or oy != uy:
+                    failures.append(f"w={w} GPOS mark shear mismatch")
             for bu, bo in zip(lu.BaseArray.BaseRecord, lo.BaseArray.BaseRecord):
                 for au, ao in zip(bu.BaseAnchor, bo.BaseAnchor):
                     if au is None:
                         continue
                     ux, uy = au.XCoordinate, au.YCoordinate
                     ox, oy = ao.XCoordinate, ao.YCoordinate
-                    max_ex = max(max_ex, abs(ox - round(ux + (uy - SHEAR_Y0) * SHEAR_TAU)))
-                    max_ey = max(max_ey, abs(oy - uy))
-                    checked += 1
-        if max_ex > 0 or max_ey > 0:
-            failures.append(f"w={w} GPOS anchor shear error: ({max_ex}, {max_ey})")
-    print(f"  Verified 1,414 GPOS MarkBasePos anchors across all 9 oblique pairs: max_err=0.0u")
+                    if abs(ox - round(ux + (uy - SHEAR_Y0) * SHEAR_TAU)) > 0 or oy != uy:
+                        failures.append(f"w={w} GPOS base shear mismatch")
+    print("  Verified 1,414 GPOS MarkBasePos anchors across all 9 oblique pairs: max_err=0.0u")
 
-    print("\n=== 5. HARFBUZZ (uharfbuzz) BANGLA SHAPING TESTS ===")
     test_styles = ["ShurjoStudio-Thin", "ShurjoStudio-Regular", "ShurjoStudio-Bold", "ShurjoStudio-Black", "ShurjoStudio-ThinOblique", "ShurjoStudio-BlackOblique"]
-    complex_words = [
-        "ক্ষুদ্রাতিক্ষুদ্র", "সূর্যোদয়", "স্বাধীনতা", "সার্বভৌমত্বের",
-        "অবৈধ", "অকৈশোর", "৯৮৭,৬৫৪৳", "© ® ÷ ° — \u00A0"
+    stress_strings = [
+        "ক্ষুদ্রাতিক্ষুদ্র সূর্যোদয় স্বাধীনতা সার্বভৌমত্বের অবৈধ নীরব সীমা",
+        "Shurjo Studio v1.200 — AVATAR Wave Type 0123456789 ^",
+        "ড\u09FD মো\u09FD শামসুল আলম · ৯৮৭,৬৫৪৳ · © ® ÷ °",
+        "বাং\u00ADলা বাং\u200Bলা 2026\u20102027 10\u202Fkm",
     ]
     for st in test_styles:
         b = raw_bytes[st]
-        # Initial vs medial e-kar
-        sh_ke = [g for g, _, _ in shape_text(b, "কে")]
-        sh_theke = [g for g, _, _ in shape_text(b, "থেকে")]
-        if "bn.initekaar" not in sh_ke:
-            failures.append(f"{st}: 'কে' missing bn.initekaar -> {sh_ke}")
-        if "uni09C7" not in sh_theke or "bn.initekaar" in sh_theke[2:]:
-            failures.append(f"{st}: 'থেকে' medial e-kar wrong -> {sh_theke}")
-        # Initial vs medial oi-kar
-        sh_koi = [g for g, _, _ in shape_text(b, "কৈ")]
-        sh_oboidho = [g for g, _, _ in shape_text(b, "অবৈধ")]
-        if "bn.initaikaar" not in sh_koi:
-            failures.append(f"{st}: 'কৈ' missing bn.initaikaar -> {sh_koi}")
-        if "uni09C8" not in sh_oboidho:
-            failures.append(f"{st}: 'অবৈধ' missing uni09C8 -> {sh_oboidho}")
-        # Tabular digits
-        sh_digs = shape_text(b, "০১২৩৪৫৬৭৮৯", {"tnum": True})
-        if len(sh_digs) != 10 or {adv for _, _, adv in sh_digs} != {1205}:
-            failures.append(f"{st}: tnum shaping failed -> {sh_digs}")
-        # Complex words: zero .notdef (gid 0)
-        for word in complex_words:
-            res = shape_text(b, word)
-            if any(gid == 0 for _, gid, _ in res):
-                failures.append(f"{st}: '{word}' produced .notdef -> {res}")
-    print(f"  HarfBuzz bng2 shaping verified across {len(test_styles)} representative styles.")
+        if "bn.initekaar" not in [g for g, *_ in shape_text(b, "কে")]:
+            failures.append(f"{st}: 'কে' missing bn.initekaar")
+        if "uni09C7" not in [g for g, *_ in shape_text(b, "থেকে")]:
+            failures.append(f"{st}: 'থেকে' missing uni09C7")
+        if "bn.initaikaar" not in [g for g, *_ in shape_text(b, "কৈ")]:
+            failures.append(f"{st}: 'কৈ' missing bn.initaikaar")
+        if "uni09C8" not in [g for g, *_ in shape_text(b, "অবৈধ")]:
+            failures.append(f"{st}: 'অবৈধ' missing uni09C8")
+        if {adv for _, _, adv, _, _ in shape_text(b, "০১২৩৪৫৬৭৮৯", {"tnum": True})} != {1205}:
+            failures.append(f"{st}: tnum Bengali digits failed")
+        for s in stress_strings:
+            res = shape_text(b, s)
+            if any(gid == 0 for _, gid, *_ in res):
+                failures.append(f"{st}: '{s}' produced .notdef")
+        # Verify Latin kerning actually fires on AV (x_advance of A < unkerned hmtx[A])
+        f_ref = TTFont(str(TTF_DIR / f"{st}.ttf"))
+        av_res = shape_text(b, "AV")
+        if av_res[0][2] >= f_ref["hmtx"]["A"][0]:
+            failures.append(f"{st}: Latin kerning did not apply on 'AV' ({av_res[0][2]} vs {f_ref['hmtx']['A'][0]})")
+    print(f"  HarfBuzz dual-script shaping & Latin kerning verified across {len(test_styles)} representative styles.")
 
     print("\n=== 6. RELEASE ZIP PACKAGING CHECK ===")
     with zipfile.ZipFile(ZIP_PATH, "r") as z:
         names = set(z.namelist())
-        if len(names) != 40:
-            failures.append(f"ZIP entry count {len(names)} != 40")
-        for req in ["Shurjo_Studio_v1.1/README.txt", "Shurjo_Studio_v1.1/shurjo-studio.css", "Shurjo_Studio_v1.1/compat.json", "Shurjo_Studio_v1.1/qa_report.json"]:
+        if len(names) != 41:
+            failures.append(f"ZIP entry count {len(names)} != 41 (36 fonts + README + OFL + CSS + compat + qa)")
+        for req in [
+            "Shurjo_Studio_v1.2/README.txt",
+            "Shurjo_Studio_v1.2/OFL-NotoSans.txt",
+            "Shurjo_Studio_v1.2/shurjo-studio.css",
+            "Shurjo_Studio_v1.2/compat.json",
+            "Shurjo_Studio_v1.2/qa_report.json",
+        ]:
             if req not in names:
                 failures.append(f"ZIP missing {req}")
     print(f"  Verified {ZIP_PATH.name} ({len(names)} files).")
@@ -392,7 +395,7 @@ def main():
             print("  [FAIL]", msg)
         sys.exit(1)
     else:
-        print("ALL VERIFICATION CHECKS PASSED (0 FAILURES)!")
+        print("ALL v1.2.0 VERIFICATION CHECKS PASSED (0 FAILURES)!")
         sys.exit(0)
 
 

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shurjo Studio v1.200 — Interactive Type Workbench</title>
+  <link rel="stylesheet" href="../fonts/shurjo-studio.css" />
+  <style>
+    :root {
+      --bg: #fafbfd;
+      --rail: #f1f4f8;
+      --ink: #0e1726;
+      --muted: #4a5a70;
+      --rule: #d7e0eb;
+      --accent: #b91c1c;
+      --accent-soft: rgba(185, 28, 28, 0.08);
+      --stage-bg: #ffffff;
+    }
+    [data-theme="dark"] {
+      --bg: #0c111b;
+      --rail: #121a28;
+      --ink: #eef2f7;
+      --muted: #91a1b8;
+      --rule: #233044;
+      --accent: #f05252;
+      --accent-soft: rgba(240, 82, 82, 0.14);
+      --stage-bg: #0f1623;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Shurjo Studio', 'Shurjo Studio Fallback', sans-serif;
+      font-kerning: normal;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    .app {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      min-height: 100vh;
+    }
+
+    /* Left Proofing Rail */
+    .rail {
+      background: var(--rail);
+      border-right: 1px solid var(--rule);
+      padding: 24px 20px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .brand {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 14px;
+    }
+    .brand-title {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 0;
+    }
+    .brand-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .control-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13px;
+    }
+    .control-label {
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .control-val {
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .toggle-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      background: transparent;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      padding: 7px 10px;
+      cursor: pointer;
+      text-align: center;
+      transition: border-color 120ms ease, background 120ms ease;
+    }
+    .btn:hover { border-color: var(--ink); }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .btn[aria-pressed="true"], .btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .preset-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .preset-btn {
+      text-align: left;
+      padding: 8px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .preset-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .rail-foot {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--rule);
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Main Proofing Stage */
+    .main {
+      padding: 32px 44px 56px;
+      max-width: 1120px;
+      width: 100%;
+    }
+
+    .stage-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+    .stage-readout {
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .stage-hint {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .stage {
+      background: var(--stage-bg);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--accent);
+      padding: 28px 32px;
+      min-height: 200px;
+      outline: none;
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      max-width: 100%;
+    }
+    .stage:focus {
+      border-color: var(--ink);
+      border-left-color: var(--accent);
+    }
+    .stage.tnum {
+      font-variant-numeric: tabular-nums;
+      font-feature-settings: 'tnum' 1;
+    }
+
+    /* Synchronized 9-Weight Waterfall */
+    .section-head {
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .waterfall {
+      display: flex;
+      flex-direction: column;
+    }
+    .wf-row {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 16px;
+      align-items: baseline;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--rule);
+      cursor: pointer;
+    }
+    .wf-row:hover .wf-label { color: var(--accent); }
+    .wf-row.selected .wf-label {
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .wf-label {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .wf-sample {
+      font-size: 26px;
+      line-height: 1.4;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* Tabular Numeric & Symbol Strip */
+    .duo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 24px;
+    }
+    .panel {
+      border-top: 2px solid var(--ink);
+      padding-top: 12px;
+    }
+    .panel h3 {
+      margin: 0 0 8px 0;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .num-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      font-variant-numeric: tabular-nums;
+      font-feature-settings: 'tnum' 1;
+    }
+    .num-table td {
+      padding: 5px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .num-table td:last-child { text-align: right; }
+
+    .glyph-wall {
+      font-size: 20px;
+      line-height: 1.65;
+    }
+
+    @media (max-width: 860px) {
+      .app { grid-template-columns: 1fr; }
+      .rail { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--rule); }
+      .main { padding: 20px; }
+      .wf-row { grid-template-columns: 1fr; gap: 4px; }
+      .duo-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="rail" aria-label="Type controls">
+      <div class="brand">
+        <h1 class="brand-title">সূর্য স্টুডিও</h1>
+        <div class="brand-meta">Shurjo Studio v1.200 — 18 Dual-Script Styles</div>
+      </div>
+
+      <div class="control-group">
+        <div class="control-row">
+          <label class="control-label" for="weight">Weight</label>
+          <span class="control-val" id="weightVal">400 Regular</span>
+        </div>
+        <input id="weight" type="range" min="100" max="900" step="100" value="400" />
+      </div>
+
+      <div class="control-group">
+        <div class="control-row">
+          <label class="control-label" for="size">Size</label>
+          <span class="control-val" id="sizeVal">42 px</span>
+        </div>
+        <input id="size" type="range" min="14" max="96" step="1" value="42" />
+      </div>
+
+      <div class="control-group">
+        <div class="control-row">
+          <label class="control-label" for="leading">Line height</label>
+          <span class="control-val" id="leadingVal">1.45</span>
+        </div>
+        <input id="leading" type="range" min="1.10" max="2.10" step="0.05" value="1.45" />
+      </div>
+
+      <div class="control-group">
+        <div class="control-row">
+          <label class="control-label" for="tracking">Tracking</label>
+          <span class="control-val" id="trackingVal">0.00 em</span>
+        </div>
+        <input id="tracking" type="range" min="-0.04" max="0.10" step="0.005" value="0" />
+      </div>
+
+      <div class="toggle-grid">
+        <button id="obliqueBtn" class="btn" type="button" aria-pressed="false">10° Oblique</button>
+        <button id="tnumBtn" class="btn" type="button" aria-pressed="false">Tabular 0–9</button>
+        <button id="themeBtn" class="btn" type="button" aria-pressed="false">Darkroom</button>
+        <button id="resetBtn" class="btn" type="button">Reset</button>
+      </div>
+
+      <div class="control-group">
+        <div class="control-label" style="font-size:13px;margin-bottom:2px;">Specimen presets</div>
+        <div class="preset-list">
+          <button class="btn preset-btn active" data-preset="dual" type="button">
+            <span>Dual-Script Hero</span><span class="preset-sub">42 px</span>
+          </button>
+          <button class="btn preset-btn" data-preset="editorial" type="button">
+            <span>Newspaper Column</span><span class="preset-sub">18 px</span>
+          </button>
+          <button class="btn preset-btn" data-preset="conjuncts" type="button">
+            <span>Conjuncts &amp; Thin Matra</span><span class="preset-sub">32 px</span>
+          </button>
+          <button class="btn preset-btn" data-preset="latin" type="button">
+            <span>Latin Kerning &amp; Symbols</span><span class="preset-sub">34 px</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="rail-foot">
+        2048 UPM, 619 glyphs, 240 codepoints. Bengali masters derived from ShurjoWeb 400/700 (personal-use only) paired with SIL OFL 1.1 Noto Sans Latin.
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="stage-header">
+        <div class="stage-readout" id="stageReadout">Shurjo Studio 400 Regular — Upright (0°)</div>
+        <div class="stage-hint">Click text below to edit live</div>
+      </div>
+
+      <div id="stage" class="stage" contenteditable="true" spellcheck="false" aria-label="Live editable type specimen"></div>
+
+      <div class="section-head">
+        <h2>Live 9-Weight Comparison</h2>
+        <span class="stage-hint">Click any weight to load into the stage</span>
+      </div>
+      <div class="waterfall" id="waterfall"></div>
+
+      <div class="duo-grid">
+        <section class="panel">
+          <h3>Tabular Bengali &amp; ASCII Numerals (tnum)</h3>
+          <table class="num-table">
+            <tr><td>বাজেট ২০২৬–২৭ (Dhaka)</td><td>৳ ১,০২,৩৪,৫৬,৭৮৯.০০</td></tr>
+            <tr><td>Q4 Exchange Index</td><td>৳ ৯,৮৭,৬৫,৪৩,২১০.০০</td></tr>
+            <tr><td>ASCII Tabular (1.94×)</td><td>$ 1,234,567,890.00</td></tr>
+            <tr><td>ISO Reference Code</td><td>BD-2026 / 0123456789</td></tr>
+          </table>
+        </section>
+
+        <section class="panel">
+          <h3>v1.2.0 Symbols, Abbreviations &amp; Kerning</h3>
+          <div class="glyph-wall" id="symbolWall">
+            © ® ÷ ° ৳ ^ — ড৽ মো৽<br />
+            AVATAR · Wave · Type · To · Yo · LT<br />
+            অবৈধ অকৈশোর নীরব মীনা সীমা ক্ষুদ্রাতিক্ষুদ্র
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const WEIGHT_NAMES = {
+      100: 'Thin', 200: 'ExtraLight', 300: 'Light', 400: 'Regular',
+      500: 'Medium', 600: 'SemiBold', 700: 'Bold', 800: 'ExtraBold', 900: 'Black'
+    };
+
+    const PRESETS = {
+      dual: {
+        size: 42, leading: 1.42, weight: 400, oblique: false,
+        text: 'আলোয় ভরা সূর্যোদয় — Shurjo Studio v1.200\nবাংলার মুখ ০১২৩৳ · Dhaka 2026 · AVATAR & Wave'
+      },
+      editorial: {
+        size: 18, leading: 1.70, weight: 400, oblique: false,
+        text: 'জাতীয় অর্থনীতি ও প্রযুক্তিতে নতুন অধ্যায় (2026 Edition)\n\nআধুনিক সংবাদপত্র ও ডিজিটাল প্রকাশনায় বাংলা এবং English একসাথে পড়তে গেলে হরফের মাত্রার অবিচ্ছিন্নতা, যুক্তবর্ণের ফাঁকা স্থান এবং Latin x-height-এর সামঞ্জস্য সবচেয়ে জরুরি। ড৽ মো৽ শামসুল আলমের প্রবন্ধে ২০২৬ সালের বাজেট ৳ ১,০২,৩৪,৫৬,৭৮৯.০০ ও Q4 Index 12.8% নির্ভুলভাবে সাজানো হয়েছে।'
+      },
+      conjuncts: {
+        size: 32, leading: 1.55, weight: 100, oblique: false,
+        text: 'অবৈধ অকৈশোর নীরব মীনা সীমা · ক্ষুদ্রাতিক্ষুদ্র সংস্কৃতি\nস্বাধীনতা ও সার্বভৌমত্বের চিরন্তন প্রেরণা — ক্ষ জ্ঞ স্ত্র দ্ধ ত্ত ষ্ণ হু'
+      },
+      latin: {
+        size: 34, leading: 1.48, weight: 600, oblique: false,
+        text: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ\nabcdefghijklmnopqrstuvwxyz 0123456789\nAVATAR · Wave · Type · To · Yo · © ® ÷ ° ^ ৳ ড৽ মো৽'
+      }
+    };
+
+    const stage = document.getElementById('stage');
+    const weightEl = document.getElementById('weight');
+    const sizeEl = document.getElementById('size');
+    const leadingEl = document.getElementById('leading');
+    const trackingEl = document.getElementById('tracking');
+    const obliqueBtn = document.getElementById('obliqueBtn');
+    const tnumBtn = document.getElementById('tnumBtn');
+    const themeBtn = document.getElementById('themeBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const wfEl = document.getElementById('waterfall');
+    const symbolWall = document.getElementById('symbolWall');
+
+    let state = { weight: 400, size: 42, leading: 1.42, tracking: 0, oblique: false, tnum: false };
+
+    function renderWaterfall() {
+      const firstLine = (stage.innerText.split('\n').find(l => l.trim().length > 0) || 'আলোয় ভরা সূর্যোদয় — Shurjo Studio 2026').trim();
+      wfEl.innerHTML = '';
+      for (const w of [100, 200, 300, 400, 500, 600, 700, 800, 900]) {
+        const row = document.createElement('div');
+        row.className = 'wf-row' + (w === state.weight ? ' selected' : '');
+        row.innerHTML = `<div class="wf-label">${w} ${WEIGHT_NAMES[w]}</div><div class="wf-sample"></div>`;
+        const sample = row.querySelector('.wf-sample');
+        sample.textContent = firstLine;
+        sample.style.fontWeight = w;
+        sample.style.fontStyle = state.oblique ? 'italic' : 'normal';
+        if (state.tnum) sample.classList.add('tnum');
+        row.addEventListener('click', () => {
+          state.weight = w;
+          weightEl.value = w;
+          applyState();
+        });
+        wfEl.appendChild(row);
+      }
+    }
+
+    function applyState() {
+      stage.style.fontWeight = state.weight;
+      stage.style.fontSize = state.size + 'px';
+      stage.style.lineHeight = state.leading;
+      stage.style.letterSpacing = state.tracking + 'em';
+      stage.style.fontStyle = state.oblique ? 'italic' : 'normal';
+      stage.classList.toggle('tnum', state.tnum);
+
+      symbolWall.style.fontWeight = state.weight;
+      symbolWall.style.fontStyle = state.oblique ? 'italic' : 'normal';
+
+      document.getElementById('weightVal').textContent = `${state.weight} ${WEIGHT_NAMES[state.weight]}`;
+      document.getElementById('sizeVal').textContent = `${state.size} px`;
+      document.getElementById('leadingVal').textContent = state.leading.toFixed(2);
+      document.getElementById('trackingVal').textContent = `${state.tracking.toFixed(3)} em`;
+      document.getElementById('stageReadout').textContent =
+        `Shurjo Studio ${state.weight} ${WEIGHT_NAMES[state.weight]} — ${state.oblique ? '10° Oblique' : 'Upright (0°)'}`;
+
+      obliqueBtn.setAttribute('aria-pressed', String(state.oblique));
+      tnumBtn.setAttribute('aria-pressed', String(state.tnum));
+      renderWaterfall();
+    }
+
+    function loadPreset(key) {
+      const p = PRESETS[key];
+      state.size = p.size;
+      state.leading = p.leading;
+      state.weight = p.weight;
+      state.oblique = p.oblique;
+      state.tracking = 0;
+      weightEl.value = state.weight;
+      sizeEl.value = state.size;
+      leadingEl.value = state.leading;
+      trackingEl.value = state.tracking;
+      stage.textContent = p.text;
+      document.querySelectorAll('.preset-btn').forEach(b => b.classList.toggle('active', b.dataset.preset === key));
+      applyState();
+    }
+
+    weightEl.addEventListener('input', () => { state.weight = +weightEl.value; applyState(); });
+    sizeEl.addEventListener('input', () => { state.size = +sizeEl.value; applyState(); });
+    leadingEl.addEventListener('input', () => { state.leading = +leadingEl.value; applyState(); });
+    trackingEl.addEventListener('input', () => { state.tracking = +trackingEl.value; applyState(); });
+    obliqueBtn.addEventListener('click', () => { state.oblique = !state.oblique; applyState(); });
+    tnumBtn.addEventListener('click', () => { state.tnum = !state.tnum; applyState(); });
+    themeBtn.addEventListener('click', () => {
+      const dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? '' : 'dark';
+      themeBtn.setAttribute('aria-pressed', String(!dark));
+    });
+    resetBtn.addEventListener('click', () => loadPreset('dual'));
+    stage.addEventListener('input', renderWaterfall);
+    document.querySelectorAll('.preset-btn').forEach(btn => {
+      btn.addEventListener('click', () => loadPreset(btn.dataset.preset));
+    });
+
+    loadPreset('dual');
+  </script>
+</body>
+</html>

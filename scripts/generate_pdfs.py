@@ -15,7 +15,7 @@ import subprocess
 import threading
 from pathlib import Path
 
-ROOT = Path(r"C:\dev\shurjo-studio")
+ROOT = Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 CHROME_CANDIDATES = [
     Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),

@@ -1,72 +1,93 @@
-# Shurjo Studio — 18-Style Bangla Typeface Family
+# Shurjo Studio — 18-Style Dual-Script (Bangla + Latin) Typeface Family
 
 > **Personal-Use Only — Not for Redistribution**
-> Derived from `ShurjoWeb_400_v5_1` (Regular) and `ShurjoWeb_700_v5_1` (Bold).
-> Original typeface design by Jacob Thomas (Bangla Type Foundry); Rights Holder: Prothom Alo (`http://www.prothomalo.com`).
+> Bengali masters derived from `ShurjoWeb_400_v5_1` (Regular) and `ShurjoWeb_700_v5_1` (Bold) — original design by Jacob Thomas (Bangla Type Foundry), Rights Holder: Prothom Alo (`http://www.prothomalo.com`).
+> Embedded Basic Latin (`0–9`, `A–Z`, `a–z`) & Latin kerning pairs sourced from Google's **Noto Sans Variable Font** under the **SIL Open Font License 1.1** ([OFL-NotoSans.txt](docs/OFL-NotoSans.txt)).
 > Source copyright notices, trademark records, and `OS/2.fsType` are preserved untouched. This repository is kept **private** strictly for personal design work.
 
 ## Overview
 
-**Shurjo Studio** expands the two ShurjoWeb masters (400 Regular and 700 Bold) into a complete **18-style** static desktop and web typeface family:
+**Shurjo Studio v1.2.0** (`Version 1.200`) is a complete **18-style dual-script Bangla + Latin** desktop and web typeface family:
 - **9 Weights:** Thin (100), ExtraLight (200), Light (300), Regular (400), Medium (500), SemiBold (600), Bold (700), ExtraBold (800), Black (900)
-- **2 Slants:** Upright (`0°`) and Oblique (`10°` shear about `y₀ = 607`)
-- **Metrics:** `2048 UPM`, 554 glyphs, 170 mapped Unicode codepoints (including `U+00A0`), locked vertical metrics (`1878 / -840 / 0`, `Win 2020 / 960`), tabular Bengali digits (`tnum = 1205u`), spec-compliant static `STAT` tables, and OpenType Bengali (`bng2` / `beng`) shaping.
+- **2 Slants:** Upright (`0°`) and Oblique (`10°` clockwise shear about `y₀ = 607`)
+- **Coverage & Metrics:** `2048 UPM`, **619 glyphs**, **240 mapped Unicode codepoints** (full Bengali block + `U+09FD` `৽` + complete printable ASCII `0x20–0x7E` + `U+00A0`/`U+00AD`/`U+00B7`/`U+200B`/`U+2010`/`U+2011`/`U+202F`), locked vertical metrics (`1878 / -840 / 0`, `Win 2020 / 960`), tabular Bengali (`1205u`) & tabular ASCII digits, static `STAT` tables, OpenType `meta` (`dlng=Beng`, `slng=Beng, Latn`), and `bng2` / `beng` / `latn` shaping + kerning.
 
 ## Repository Structure
 
 ```text
 shurjo-studio/
+├── .github/workflows/
+│   └── verify.yml          # Automated CI running verify_pack.py on every push/PR
+├── masters/
+│   ├── ShurjoStudio-Regular-master.ttf
+│   └── ShurjoStudio-Bold-master.ttf
+├── third_party/notosans/
+│   ├── NotoSans[wdth,wght].ttf
+│   └── OFL.txt
 ├── fonts/
-│   ├── shurjo-studio.css   # Ready-to-use @font-face stylesheet for all 18 styles
-│   ├── ttf/                # 18 static TrueType desktop fonts (v1.100)
-│   └── woff2/              # 18 Brotli-compressed WOFF2 web fonts (v1.100)
+│   ├── shurjo-studio.css   # Ready-to-use @font-face stylesheet + utility classes
+│   ├── ttf/                # 18 static TrueType desktop fonts (v1.200)
+│   └── woff2/              # 18 Brotli-compressed WOFF2 web fonts (v1.200)
 ├── reports/
-│   ├── compat.json         # Per-glyph master compatibility & v1.1 refinement log
-│   └── qa_report.json      # Automated QA summary & per-style metrics
+│   ├── compat.json         # Compatibility, curve optimization, & refinement log
+│   └── qa_report.json      # Automated QA checks & per-style metrics
 ├── docs/
 │   ├── README.txt          # Release pack documentation
+│   ├── OFL-NotoSans.txt    # SIL OFL 1.1 license for embedded Noto Sans Latin
+│   ├── playground.html     # Interactive browser specimen & type workbench
 │   ├── Shurjo_Studio_Specimen_Sheet.pdf
 │   └── Shurjo_Studio_Bangla_Combination_Verification.pdf
 ├── release/
 │   ├── Shurjo_Studio_v1.0_Font_Pack.zip
-│   └── Shurjo_Studio_v1.1_Font_Pack.zip
+│   ├── Shurjo_Studio_v1.1_Font_Pack.zip
+│   └── Shurjo_Studio_v1.2_Font_Pack.zip
 └── scripts/
-    ├── build_v1_1.py       # Reproducible v1.0 -> v1.1 font build & packaging pipeline
+    ├── build_v1_1.py       # Historical v1.0 -> v1.1 pipeline
+    ├── build_v1_2.py       # Reproducible v1.2 dual-script + curve optimizer builder
     ├── generate_pdfs.py    # Headless Chrome (HarfBuzz bng2) PDF proof generator
-    ├── verify_pack.py      # Exhaustive automated SFNT/geometry/matra/HarfBuzz QA suite
+    ├── verify_pack.py      # Cross-platform automated SFNT/geometry/matra/HarfBuzz QA suite
+    ├── install_windows.ps1 # Per-user Windows installer/uninstaller (no admin required)
     └── templates/
         ├── specimen.html
         └── combination_verification.html
 ```
 
-## Build & Verification
+## Quick Start
 
-Requires Python 3.12 (`uv`) and Google Chrome/Edge (for PDF rendering):
+### Install All 18 Styles on Windows (Per-User, No Admin)
+```powershell
+.\scripts\install_windows.ps1
+# To remove later:
+.\scripts\install_windows.ps1 -Uninstall
+```
 
+### Open the Interactive Playground
+```powershell
+python -m http.server 8000
+# Open http://localhost:8000/docs/playground.html
+```
+
+### Rebuild & Verify from Source
 ```powershell
 uv venv --python 3.12 .venv
 uv pip install --python .\.venv\Scripts\python.exe "fonttools[woff]" pyclipper uharfbuzz
 
-# Rebuild v1.1.0 fonts, reports, and release ZIP from the v1.0.0 baseline
-.\.venv\Scripts\python.exe scripts\build_v1_1.py
-
-# Run exhaustive automated verification (SFNT, outlines, monotonicity, matra, STAT, HarfBuzz)
+.\.venv\Scripts\python.exe scripts\build_v1_2.py
 .\.venv\Scripts\python.exe scripts\verify_pack.py
-
-# Regenerate HarfBuzz-shaped specimen & combination verification PDFs
 .\.venv\Scripts\python.exe scripts\generate_pdfs.py
 ```
 
 ## Changelog
 
+### v1.2.0 (2026-12-07)
+- **Embedded SIL OFL 1.1 Humanist Latin (`0–9`, `A–Z`, `a–z`):** Instanced Google's `NotoSans[wdth,wght].ttf` along stem-calibrated weights (`115..695`), scaled `1.94×` into 2048 UPM (`CapHeight = 1385u`, `xHeight = 1040u`) to harmonize with Shurjo's Bangla body and punctuation, sheared `10°` about `y₀ = 607` on all Obliques, merged `306` Latin `GPOS` kerning pairs per weight, and kept ASCII `0–9` tabular.
+- **Hausdorff-verified quadratic spline optimization:** Cut derived-weight point counts by **37.1%–39.3%** (`112,100 → 69,560` pts on Thin, `103,106 → 62,630` on Black) within `<= 1.45u` (`0.07%` em) Hausdorff deviation, shrinking the full release ZIP from `5.69 MB` (`v1.0`) to **`4.67 MB`** even with 65 new glyphs and Latin kerning added.
+- **Expanded Unicode & OpenType `meta` coverage:** Mapped `U+005E` (`^`), added `U+09FD` (Bengali Abbreviation Sign `৽`), added `U+00B7` (middle dot `·`), mapped `U+00AD` (SHY), `U+200B` (ZWSP), `U+2010`/`U+2011` (hyphens), added `U+202F` (narrow NBSP), and added OpenType `meta` (`dlng=Beng`, `slng=Beng, Latn`).
+- **Thin (100) optical weight evening & oblique punctuation clearance:** Reduced 44-letter core Bangla `Thin/Regular` ink-area spread from `0.219` down to **`0.089`**, calibrated `parenleft`/`ellipsis` 500/600 monotonicity (`0` inversions across all 619 glyphs), and added oblique punctuation clearance kerning.
+- **Interactive playground, Windows installer, standalone `masters/`, & CI:** Added `docs/playground.html`, `scripts/install_windows.ps1`, standalone `masters/`, and `.github/workflows/verify.yml`.
+
 ### v1.1.0 (2026-12-07)
-- **Fixed broken nested outlines (`©` and `®`):** Replaced flat offsetting with depth-aware `pyclipper` `PolyTree` anisotropic offsetting so `copyright` (3 contours) and `registered` (4 contours) preserve crisp inner `C` and `R` letters across all 18 styles.
-- **Cleaned degenerate micro-contours:** Stripped 7 (Regular), 721 (Bold), and 2–7 (derived weights) zero-area/micro-contours (`< 50 u²`), dropping Bold `maxContours` from `69` to `8` with zero visual change.
-- **Unfroze Taka (`৳`, `U+09F3`) & 13 Bangla conjuncts/marks:** Eliminating master pinholes removed false topology-guard freezes; `৳` Thin/Regular ink ratio improved from `0.972` (stuck at Regular) to `0.620`, matching Bengali numeral weights across 100–900.
-- **Eliminated all 32+ `Medium (500) > SemiBold (600)` weight inversions:** Re-derived 18 unbolded-in-700 glyphs (`divide` `÷`, `registered`, `degree` `°`, `bn.raphala`, etc.) monotonically across 100–900 (`÷` bar grows `9u → 45u` instead of collapsing to `5u` in SemiBold) and calibrated per-glyph deltas for 15 low-contrast punctuation/symbol glyphs (`" # $ % & ' * + \ { } £ ™ ©`) plus residual punctuation (`parenright`, `comma`, `quotesinglbase`).
-- **Fixed Thin 100 matra headline joins & heavy `ী` alignment:** Extended right matra bevels on `uni09C8` (`ৈ`) and `uni09A8/AE/B8` (`ন/ম/স`) plus left matra bevel on `uni09C0` (`ী`), raising minimum mid-matra overlap across all pairs at Thin 100 from `-17.5u` (gap) to `+8.9u`, and fixed `uni09C0` `xMax` recession at ExtraBold/Black (`489 → 493 → 497`).
-- **Spec-compliant static `STAT` tables:** Replaced 11-entry variable-style `STAT` tables with 2 instance-specific AxisValues (`wght`, `slnt`) per file and a dedicated `"Regular"` `elidedFallbackNameID`.
-- **Metadata & web compatibility polish:** Mapped `U+00A0` (non-breaking space) to `space`, set `OS/2.panose.bLetterForm = 9` on all 9 Oblique styles, scaled `post.underlineThickness` & `OS/2.yStrikeoutSize` per weight (`48u → 230u`), updated `README.txt`, and regenerated both verification PDFs with new v1.1 proof strips.
+- Fixed nested island contours on `©` and `®`, stripped 7 (Regular) + 721 (Bold) micro-contours, unfroze `৳` Taka and 13 conjuncts, eliminated all 32+ Medium>SemiBold weight inversions (`÷`, `bn.raphala`, `°`, etc.), closed Thin 100 `ৈ`/`নী/মী/সী` matra gaps, fixed static `STAT` tables, mapped `U+00A0`, set `PANOSE` oblique bit, and scaled underline/strikeout thickness per weight.
 
 ### v1.0.0 (2026-11-16)
 - Initial 18-style personal-use baseline import from `Shurjo_Studio_v1.0_Font_Pack.zip`.

@@ -5535,7 +5535,7 @@
       "headline_coverage": 0.122
     }
   },
-  "version": "1.100",
+  "version": "1.200",
   "v1_1_improvements": {
     "micro_contours_cleaned": {
       "Thin": {
@@ -5702,5 +5702,93 @@
         "mode": "v1.1_unfrozen_C2"
       }
     ]
+  },
+  "v1_2_improvements": {
+    "outline_optimization_stats": {
+      "Thin": {
+        "before": 112100,
+        "after": 69560,
+        "reduction_pct": 37.9
+      },
+      "ExtraLight": {
+        "before": 109511,
+        "after": 68839,
+        "reduction_pct": 37.1
+      },
+      "Light": {
+        "before": 109699,
+        "after": 68434,
+        "reduction_pct": 37.6
+      },
+      "Regular": {
+        "before": 58023,
+        "after": 58023,
+        "reduction_pct": 0.0
+      },
+      "Medium": {
+        "before": 105843,
+        "after": 65426,
+        "reduction_pct": 38.2
+      },
+      "SemiBold": {
+        "before": 105328,
+        "after": 65678,
+        "reduction_pct": 37.6
+      },
+      "Bold": {
+        "before": 60920,
+        "after": 60920,
+        "reduction_pct": 0.0
+      },
+      "ExtraBold": {
+        "before": 103943,
+        "after": 63450,
+        "reduction_pct": 39.0
+      },
+      "Black": {
+        "before": 103106,
+        "after": 62630,
+        "reduction_pct": 39.3
+      }
+    },
+    "thin_outliers_tuned": [
+      "uni098C (0.803 -> 0.635)",
+      "uni098B (0.689 -> 0.635)",
+      "uni0990 (0.688 -> 0.635)",
+      "uni099E (0.690 -> 0.648)",
+      "uni098F (0.679 -> 0.635)"
+    ],
+    "latin_embedded": {
+      "source": "Noto Sans Variable Font (SIL OFL 1.1)",
+      "scale_to_2048_upm": 1.94,
+      "glyphs_added": 62,
+      "kern_pairs_per_weight": {
+        "Thin": 306,
+        "ExtraLight": 306,
+        "Light": 306,
+        "Regular": 306,
+        "Medium": 306,
+        "SemiBold": 306,
+        "Bold": 306,
+        "ExtraBold": 306,
+        "Black": 306
+      }
+    },
+    "unicode_additions": [
+      "U+0030..U+0039",
+      "U+0041..U+005A",
+      "U+0061..U+007A",
+      "U+005E",
+      "U+00AD",
+      "U+09FD",
+      "U+200B",
+      "U+2010",
+      "U+2011",
+      "U+202F"
+    ],
+    "meta_table": {
+      "dlng": "Beng",
+      "slng": "Beng, Latn"
+    }
   }
 }

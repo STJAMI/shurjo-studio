@@ -1,9 +1,20 @@
 /*!
- * Shurjo Studio v1.100 — 18-Style Personal-Use Typeface Family (Thin 100 to Black 900, Upright & 10deg Oblique)
- * Derived by interpolation, anisotropic stroke offsetting, and oblique shear from ShurjoWeb 400 and 700 (v5.1).
- * Original typeface design by Jacob Thomas / Bangla Type Foundry; Copyright (c) Prothom Alo.
+ * Shurjo Studio v1.200 — 18-Style Dual-Script (Bangla + SIL OFL Latin) Typeface Family
+ * Nine Weights (Thin 100 to Black 900) x Upright & 10deg Oblique · 2048 UPM
+ * Bengali Masters: ShurjoWeb 400 & 700 (Jacob Thomas / Bangla Type Foundry; Copyright Prothom Alo)
+ * Latin Companion (0-9, A-Z, a-z): Noto Sans Variable Font (SIL Open Font License 1.1)
  * Strictly for personal design work — NOT for redistribution.
  */
+
+/* Metric-matched fallback for extended scripts outside Bengali/Basic Latin */
+@font-face {
+  font-family: 'Shurjo Studio Fallback';
+  src: local('Segoe UI'), local('Inter'), local('Helvetica Neue'), local('Arial');
+  size-adjust: 102%;
+  ascent-override: 92%;
+  descent-override: 41%;
+  line-gap-override: 0%;
+}
 
 /* Thin (100) */
 @font-face {
@@ -187,9 +198,25 @@
 
 /* Utility classes */
 .shurjo-studio {
-  font-family: 'Shurjo Studio', sans-serif;
-  font-kerning: normal; /* Note: Do NOT set 'init' 1 in font-feature-settings; the OpenType Indic shaper applies 'init' automatically only to word-initial e-kar/oi-kar */
+  font-family: 'Shurjo Studio', 'Shurjo Studio Fallback', sans-serif;
+  font-kerning: normal; /* Do NOT set 'init' 1; HarfBuzz applies 'init' automatically word-initially */
 }
+
+.shurjo-headline {
+  font-family: 'Shurjo Studio', 'Shurjo Studio Fallback', sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  font-kerning: normal;
+}
+
+.shurjo-editorial {
+  font-family: 'Shurjo Studio', 'Shurjo Studio Fallback', sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
+  font-kerning: normal;
+}
+
 .shurjo-tabular {
   font-variant-numeric: tabular-nums;
   font-feature-settings: 'tnum' 1;
