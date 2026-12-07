@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <title>Shurjo Studio v1.100 — Complete 18-Style Type Specimen</title>
+  <link rel="stylesheet" href="/fonts/shurjo-studio.css" />
+  <style>
+    @page {
+      size: A4;
+      margin: 10.5mm 12mm 11mm 12mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #16202a;
+      background: #ffffff;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .bn {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-kerning: normal;
+      /* Never set 'init' 1 explicitly; HarfBuzz applies it word-initially */
+    }
+    .tnum {
+      font-variant-numeric: tabular-nums;
+      font-feature-settings: 'tnum' 1;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid #16202a;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+    .header h1 {
+      margin: 0 0 2px 0;
+      font-size: 16pt;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #16202a;
+    }
+    .header .sub {
+      color: #4b5b6b;
+      font-size: 8.2pt;
+    }
+    .badge-bn {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-weight: 700;
+      font-size: 16pt;
+      line-height: 1.15;
+      color: #a94422;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .badge-ver {
+      font-family: 'Segoe UI', sans-serif;
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #4b5b6b;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: #16202a;
+      border-bottom: 1px solid #cfd8e3;
+      padding-bottom: 2px;
+      margin: 9px 0 6px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 8px;
+    }
+    th {
+      background: #1b2838;
+      color: #ffffff;
+      font-size: 7.6pt;
+      font-weight: 600;
+      text-align: left;
+      padding: 4.5px 6px;
+    }
+    td {
+      border-bottom: 1px solid #dde4ec;
+      padding: 4px 6px;
+      vertical-align: middle;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .meta-col {
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: #1b2838;
+      white-space: nowrap;
+      width: 15%;
+    }
+    .axis-col {
+      font-family: Consolas, monospace;
+      font-size: 7.2pt;
+      color: #546578;
+      white-space: nowrap;
+      width: 13%;
+    }
+    .spec-col {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 10.4pt;
+      line-height: 1.38;
+      white-space: nowrap;
+      width: 36%;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 10px;
+    }
+    .card {
+      border: 1px solid #d5dde7;
+      border-radius: 5px;
+      padding: 8px 10px;
+      background: #fcfdff;
+    }
+    .card-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #a94422;
+      margin-bottom: 5px;
+    }
+    .card-bn-lg {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 14.5pt;
+      line-height: 1.45;
+      margin-bottom: 4px;
+    }
+    .card-bn-sm {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 10pt;
+      line-height: 1.52;
+      color: #22303d;
+    }
+    .editorial-head {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 13.5pt;
+      line-height: 1.35;
+      margin: 0 0 4px 0;
+    }
+    .editorial-byline {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 8.8pt;
+      color: #a94422;
+      margin-bottom: 5px;
+    }
+    .editorial-body {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 9.8pt;
+      line-height: 1.56;
+      color: #1f2b37;
+    }
+    .page-break {
+      page-break-before: always;
+    }
+    .proof-table td {
+      padding: 3.5px 6px;
+    }
+    .proof-bn {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 11.2pt;
+      line-height: 1.38;
+    }
+    .note-box {
+      background: #f5f7fa;
+      border-left: 3px solid #a94422;
+      padding: 6px 9px;
+      font-size: 8pt;
+      color: #2f3e4d;
+      margin-bottom: 9px;
+    }
+    .footer {
+      margin-top: 8px;
+      text-align: right;
+      font-size: 7.5pt;
+      color: #6b7b8c;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div>
+      <h1>Shurjo Studio — Complete 18-Style Type Specimen</h1>
+      <div class="sub">Nine Weights (Thin 100 to Black 900) × Upright &amp; 10° Oblique · 2048 UPM · Personal-Use Build v1.100 · Static STAT + Cleaned Outlines</div>
+    </div>
+    <div class="badge-bn">
+      সূর্য স্টুডিও<br/>
+      <span class="badge-ver">Release v1.100 · 2026-12-07</span>
+    </div>
+  </div>
+
+  <h2>1. Nine-Weight Upright &amp; 10° Oblique Waterfall (100–900)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Weight / Style</th>
+        <th>Axis (t_cal)</th>
+        <th>Upright Specimen (0° Slant)</th>
+        <th>10° Oblique Specimen (y₀ = 607 Shear)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="meta-col">100 Thin</td><td class="axis-col">-0.700 (45u)</td><td class="spec-col" style="font-weight:100">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:100;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">200 ExtraLight</td><td class="axis-col">-0.506 (62u)</td><td class="spec-col" style="font-weight:200">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:200;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">300 Light</td><td class="axis-col">-0.277 (82u)</td><td class="spec-col" style="font-weight:300">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:300;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">400 Regular (M)</td><td class="axis-col">0.000 (106u)</td><td class="spec-col" style="font-weight:400">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:400;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">500 Medium</td><td class="axis-col">+0.333 (135u)</td><td class="spec-col" style="font-weight:500">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:500;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">600 SemiBold</td><td class="axis-col">+0.667 (165u)</td><td class="spec-col" style="font-weight:600">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:600;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">700 Bold (M)</td><td class="axis-col">+1.000 (194u)</td><td class="spec-col" style="font-weight:700">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:700;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">800 ExtraBold</td><td class="axis-col">+1.241 (215u)</td><td class="spec-col" style="font-weight:800">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:800;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+      <tr><td class="meta-col">900 Black</td><td class="axis-col">+1.470 (235u)</td><td class="spec-col" style="font-weight:900">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td><td class="spec-col" style="font-weight:900;font-style:italic">আলোয় ভরা সূর্যোদয় ও বাংলার মুখ ০১২৩৳</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. v1.1.0 Refinement Proof Strip (Nested ©/®, Unfrozen ৳, Monotonic ÷/°, &amp; Thin ৈ/নী Matra)</h2>
+  <div class="note-box">
+    Verify below across all 9 weights: <strong>©</strong> and <strong>®</strong> retain crisp inner letters, <strong>৳</strong> matches Bengali numeral stroke weight at 100–300 &amp; 600, <strong>÷</strong> and <strong>°</strong> scale monotonically without collapsing in SemiBold 600, and medial <strong>ৈ</strong> / <strong>নী</strong> / <strong>সী</strong> connect seamlessly at Thin 100.
+  </div>
+  <table class="proof-table">
+    <thead>
+      <tr>
+        <th style="width:17%">Weight</th>
+        <th style="width:35%">Symbols &amp; Taka (© ® ÷ ° ৳ # % &amp; +)</th>
+        <th style="width:48%">Matra &amp; Unfrozen Conjuncts (অবৈধ নীরব সীমা প্রিয় ত্ত গ্দ ষ্ণ)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="meta-col">100 Thin</td><td class="proof-bn" style="font-weight:100">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:100">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">200 ExtraLight</td><td class="proof-bn" style="font-weight:200">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:200">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">300 Light</td><td class="proof-bn" style="font-weight:300">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:300">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">400 Regular</td><td class="proof-bn" style="font-weight:400">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:400">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">500 Medium</td><td class="proof-bn" style="font-weight:500">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:500">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">600 SemiBold</td><td class="proof-bn" style="font-weight:600">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:600">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">700 Bold</td><td class="proof-bn" style="font-weight:700">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:700">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">800 ExtraBold</td><td class="proof-bn" style="font-weight:800">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:800">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+      <tr><td class="meta-col">900 Black</td><td class="proof-bn" style="font-weight:900">© ® ÷ ° ৯৮৭,৬৫৪৳ # % &amp; +</td><td class="proof-bn" style="font-weight:900">অবৈধ অকৈশোর নীরব মীনা সীমা প্রিয় গ্দ ত্ত ষ্ণ হু</td></tr>
+    </tbody>
+  </table>
+  <div class="footer">Shurjo Studio v1.100 Type Specimen · Page 1 of 2</div>
+
+  <div class="page-break"></div>
+
+  <h2>3. Extreme Weight Renders (Conjuncts, Vowel Hooks &amp; Headline Continuity)</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">100 Thin Upright &amp; Oblique (t_cal = -0.700)</div>
+      <div class="card-bn-lg" style="font-weight:100">ক্ষুদ্রাতিক্ষুদ্র বিজ্ঞান ও প্রযুক্তি চর্চা</div>
+      <div class="card-bn-sm" style="font-weight:100">
+        ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ঢ ণ ত থ দ ধ ন প ফ ব ভ ম য র ল শ ষ স হ<br/>
+        <span style="font-style:italic">ক্ষ জ্ঞ স্ত্র দ্ধ ত্ত ন্ধ ম্প শ্র হ্র র্ক কৃ কূ কে কৈ কো কৌ চাঁদ ৯৮৭,৬৫৪৳</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">200 ExtraLight Upright &amp; Oblique (t_cal = -0.506)</div>
+      <div class="card-bn-lg" style="font-weight:200">ক্ষুদ্রাতিক্ষুদ্র বিজ্ঞান ও প্রযুক্তি চর্চা</div>
+      <div class="card-bn-sm" style="font-weight:200">
+        ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ঢ ণ ত থ দ ধ ন প ফ ব ভ ম য র ল শ ষ স হ<br/>
+        <span style="font-style:italic">ক্ষ জ্ঞ স্ত্র দ্ধ ত্ত ন্ধ ম্প শ্র হ্র র্ক কৃ কূ কে কৈ কো কৌ চাঁদ ৯৮৭,৬৫৪৳</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">400 Regular Master vs. 500 Medium, 600 SemiBold &amp; 700 Bold</div>
+      <div class="card-bn-sm" style="font-weight:400">৪০০: স্বাধীনতা ও সার্বভৌমত্বের চিরন্তন প্রেরণা — ক্ষ জ্ঞ স্ত্র দ্ধ</div>
+      <div class="card-bn-sm" style="font-weight:500">৫০০: স্বাধীনতা ও সার্বভৌমত্বের চিরন্তন প্রেরণা — ক্ষ জ্ঞ স্ত্র দ্ধ</div>
+      <div class="card-bn-sm" style="font-weight:600">৬০০: স্বাধীনতা ও সার্বভৌমত্বের চিরন্তন প্রেরণা — ক্ষ জ্ঞ স্ত্র দ্ধ</div>
+      <div class="card-bn-sm" style="font-weight:700">৭০০: স্বাধীনতা ও সার্বভৌমত্বের চিরন্তন প্রেরণা — ক্ষ জ্ঞ স্ত্র দ্ধ</div>
+    </div>
+    <div class="card">
+      <div class="card-title">800 ExtraBold &amp; 900 Black (t_cal = +1.241 / +1.470)</div>
+      <div class="card-bn-lg" style="font-weight:800">ক্ষুদ্রাতিক্ষুদ্র বিজ্ঞান ও প্রযুক্তি চর্চা</div>
+      <div class="card-bn-lg" style="font-weight:900">ক্ষুদ্রাতিক্ষুদ্র বিজ্ঞান ও প্রযুক্তি চর্চা</div>
+      <div class="card-bn-sm" style="font-weight:900;font-style:italic">ক্ষ জ্ঞ স্ত্র দ্ধ ত্ত ন্ধ ম্প শ্র হ্র র্ক কৃ কূ কে কৈ কো কৌ চাঁদ ৯৮৭,৬৫৪৳</div>
+    </div>
+  </div>
+
+  <h2>4. Editorial Optical Sizing &amp; Newspaper Column Pairing</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="editorial-head" style="font-weight:700">জাতীয় অর্থনীতি ও শিল্পায়নে নতুন দিগন্তের সূচনা</div>
+      <div class="editorial-byline" style="font-weight:500;font-style:italic">বিশেষ প্রতিবেদক · ঢাকা, ৭ ডিসেম্বর ২০২৬</div>
+      <div class="editorial-body" style="font-weight:400">
+        আধুনিক সংবাদপত্র ও ডিজিটাল প্রকাশনায় বাংলা হরফের পঠনযোগ্যতা নির্ভর করে মাত্রার অবিচ্ছিন্নতা, যুক্তবর্ণের অভ্যন্তরীণ ফাঁকা স্থান এবং কার-চিহ্নের সুষম অবস্থানের ওপর।
+        <strong style="font-weight:600">সূর্য স্টুডিও (v1.100)</strong> পরিবারে ৪০০ এবং ৭০০ মাস্টার থেকে নিখুঁত পরিমাপের মাধ্যমে ৯টি ওজন এবং ১০ ডিগ্রি তির্যক শৈলী তৈরি করা হয়েছে।
+      </div>
+    </div>
+    <div class="card">
+      <div class="editorial-head" style="font-weight:600;font-style:italic">সাহিত্য, সংস্কৃতি ও মুদ্রণশিল্পের বিবর্তন</div>
+      <div class="editorial-byline" style="font-weight:300;font-style:italic">হালকা (Light 300) ও মাঝারি (Medium 500) শৈলীর সমন্বয়</div>
+      <div class="editorial-body" style="font-weight:300;font-style:italic">
+        দীর্ঘ প্রবন্ধ ও সাময়িকীর পাতায় হালকা ওজনের হরফ চোখের আরাম বজায় রাখে, আবার উপশিরোনামে <span style="font-weight:500">মিডিয়াম (৫০০)</span> ও <span style="font-weight:600">সেমিবোল্ড অবলিক (৬০০)</span> তথ্যের গুরুত্ব স্পষ্ট করে তোলে। প্রতিটি স্বরচিহ্ন এবং রেফ-চন্দ্রবিন্দু অবলিক শৈলীতেও নিখুঁতভাবে মূল অক্ষরের সাথে যুক্ত থাকে।
+      </div>
+    </div>
+  </div>
+
+  <h2>5. OpenType Shaping Matrix (GSUB Conjuncts, GPOS Marks &amp; Tabular Numerals)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:24%">Shaping Category</th>
+        <th style="width:38%">300 Light / 500 Medium Specimen</th>
+        <th style="width:38%">700 Bold / 900 Black Specimen</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="meta-col">Akhand &amp; Kssa/Jnya (akhn)</td>
+        <td class="proof-bn" style="font-weight:300">ক্ষ জ্ঞ ক্ক ক্ট ক্ত ক্ত্র ক্ব ক্য ক্র ক্ল ক্ষ্ম ক্ষ্য</td>
+        <td class="proof-bn" style="font-weight:700">ক্ষ জ্ঞ ক্ক ক্ট ক্ত ক্ত্র ক্ব ক্য ক্র ক্ল ক্ষ্ম ক্ষ্য</td>
+      </tr>
+      <tr>
+        <td class="meta-col">Three-Consonant Ligatures</td>
+        <td class="proof-bn" style="font-weight:500">স্ত্র দ্ধ্র ন্ত্র ন্দ্র ম্প্র স্প্র ষ্ট্র স্ক্র স্থ্য ক্ত্র</td>
+        <td class="proof-bn" style="font-weight:900">স্ত্র দ্ধ্র ন্ত্র ন্দ্র ম্প্র স্প্র ষ্ট্র স্ক্র স্থ্য ক্ত্র</td>
+      </tr>
+      <tr>
+        <td class="meta-col">Stacked Marks (mark/blwm)</td>
+        <td class="proof-bn" style="font-weight:300">কঁ কীঁ কু কূ কৃ কেঁ কৈ কোঁ কৌ র্কি র্কী র্কু র্কে</td>
+        <td class="proof-bn" style="font-weight:700">কঁ কীঁ কু কূ কৃ কেঁ কৈ কোঁ কৌ র্কি র্কী র্কু র্কে</td>
+      </tr>
+      <tr>
+        <td class="meta-col">Tabular Digits (tnum = 1205u)</td>
+        <td class="proof-bn tnum" style="font-weight:500">৳ ১,০২,৩৪,৫৬,৭৮৯.০০ | ০১২৩৪৫৬৭৮৯</td>
+        <td class="proof-bn tnum" style="font-weight:900">৳ ৯,৮৭,৬৫,৪৩,২১০.০০ | ০১২৩৪৫৬৭৮৯</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="footer">Shurjo Studio v1.100 Type Specimen · Page 2 of 2</div>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <title>Shurjo Studio v1.100 — Bangla Combination Verification Suite</title>
+  <link rel="stylesheet" href="/fonts/shurjo-studio.css" />
+  <style>
+    @page {
+      size: A4;
+      margin: 13mm 13mm 14mm 13mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #16202a;
+      background: #ffffff;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.4;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .bn {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-kerning: normal;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 2px solid #16202a;
+      padding-bottom: 7px;
+      margin-bottom: 9px;
+    }
+    .header h1 {
+      margin: 0 0 3px 0;
+      font-size: 16pt;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .header .sub {
+      color: #4b5b6b;
+      font-size: 8.2pt;
+    }
+    .badge-bn {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-weight: 700;
+      font-size: 13.5pt;
+      line-height: 1.25;
+      color: #a94422;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .callout {
+      background: #f6f8fb;
+      border-left: 3px solid #a94422;
+      padding: 6px 9px;
+      font-size: 8pt;
+      color: #243342;
+      margin-bottom: 9px;
+    }
+    h2 {
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: #16202a;
+      border-bottom: 1px solid #cfd8e3;
+      padding-bottom: 3px;
+      margin: 10px 0 6px 0;
+    }
+    .desc {
+      font-size: 8.1pt;
+      color: #3d4d5d;
+      margin: 0 0 6px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 8px;
+    }
+    th {
+      background: #1b2838;
+      color: #ffffff;
+      font-size: 7.6pt;
+      font-weight: 600;
+      text-align: left;
+      padding: 5px 6px;
+    }
+    td {
+      border-bottom: 1px solid #dde4ec;
+      padding: 4.5px 6px;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .lbl {
+      font-size: 7.7pt;
+      font-weight: 700;
+      color: #1b2838;
+      width: 18%;
+    }
+    .cell-bn {
+      font-family: 'Shurjo Studio', sans-serif;
+      font-size: 10.7pt;
+      line-height: 1.5;
+    }
+    .page-break { page-break-before: always; }
+    .footer {
+      margin-top: 6px;
+      text-align: right;
+      font-size: 7.4pt;
+      color: #6b7b8c;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div>
+      <h1>Shurjo Studio v1.100 — Bangla Combination Verification Suite</h1>
+      <div class="sub">Exhaustive Diagnostic Proof: Initial vs. Medial E-Kar/Oi-Kar/O-Kar/Ou-Kar, Contextual I-Kar/II-Kar, U-Kar/Ri-Kar, Phalas &amp; All Conjuncts</div>
+    </div>
+    <div class="badge-bn">বাংলা বানান ও<br/>যুক্তবর্ণ পরীক্ষণ</div>
+  </div>
+
+  <div class="callout">
+    <strong>v1.1.0 Shaping &amp; Matra Verification:</strong> HarfBuzz automatically applies <code>init</code> (Lookup 10: <code>uni09C7 → bn.initekaar</code>, <code>uni09C8 → bn.initaikaar</code>) exclusively on word-initial syllables. In v1.100, Thin (100) right-matra bevels on <code>uni09C8</code> (ৈ) and <code>uni09A8/AE/B8</code> (ন/ম/স) plus left-matra on <code>uni09C0</code> (ী) are extended so every word-medial matra joins with zero hairline gaps across all 9 weights and 10° obliques.
+  </div>
+
+  <h2>1. এ-কার (ে), ঐ-কার (ৈ), ও-কার (ো), ঔ-কার (ৌ) — Initial/Isolated vs. Word-Medial/Final</h2>
+  <p class="desc">Verify that every isolated or word-initial syllable on the left uses the open initial form (no left matra tail), while every word-medial or word-final syllable on the right connects continuously to the preceding letter's matra.</p>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:17%">Vowel Sign &amp; Weight</th>
+        <th style="width:41.5%">Isolated &amp; Word-Initial (Open Left: bn.initekaar / bn.initaikaar)</th>
+        <th style="width:41.5%">Word-Medial &amp; Word-Final (Connected: uni09C7 / uni09C8)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="lbl"><span class="bn">ে</span> (E-Kar) · 100 Thin</td>
+        <td class="cell-bn" style="font-weight:100">কে খে গে ঘে চে ছে জে টে ডে তে দে নে পে ফে বে ভে মে যে রে লে শে ষে সে হে</td>
+        <td class="cell-bn" style="font-weight:100">থেকে দেখে লাগে কাছে বাজে মাঠে ছাদে জানে মাপে ভাবে নামে করে বলে দেশে শেষে আসে</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ে</span> (E-Kar) · 300 Light</td>
+        <td class="cell-bn" style="font-weight:300">কেবল খেলা গেরুয়া চেতনা ছেলে জেলা টেবিল দেশ নেতা পেট বেল মেঘ রেল শেষ সেবা</td>
+        <td class="cell-bn" style="font-weight:300">আমাকে বিকেলে আবেগে সচেষ্ট একছেলে অজেয় অটেল আদেশ অনেক আপেল আবেগ সযত্নে</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ে</span> (E-Kar) · 400 Regular</td>
+        <td class="cell-bn" style="font-weight:400">কে খে গে ঘে চে ছে জে টে ডে তে দে নে পে ফে বে ভে মে যে রে লে শে ষে সে হে</td>
+        <td class="cell-bn" style="font-weight:400">থেকে দেখে লাগে কাছে বাজে মাঠে ছাদে জানে মাপে ভাবে নামে করে বলে দেশে শেষে আসে</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ে</span> (E-Kar) · 500 Medium</td>
+        <td class="cell-bn" style="font-weight:500">কেবল খেলা গেরুয়া চেতনা ছেলে জেলা টেবিল দেশ নেতা পেট বেল মেঘ রেল শেষ সেবা</td>
+        <td class="cell-bn" style="font-weight:500">ছেলেমেয়েদের একেবারে নিমেষে পরিশেষে আরেকটি প্রত্যেকটি বিকেলে সবুজের সমারোহে</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ে</span> (E-Kar) · 700 Bold</td>
+        <td class="cell-bn" style="font-weight:700">কে খে গে ঘে চে ছে জে টে ডে তে দে নে পে ফে বে ভে মে যে রে লে শে ষে সে হে</td>
+        <td class="cell-bn" style="font-weight:700">থেকে দেখে লাগে কাছে বাজে মাঠে ছাদে জানে মাপে ভাবে নামে করে বলে দেশে শেষে আসে</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ে</span> (E-Kar) · 900 Black</td>
+        <td class="cell-bn" style="font-weight:900">কেবল খেলা গেরুয়া চেতনা ছেলে জেলা টেবিল দেশ নেতা পেট বেল মেঘ রেল শেষ সেবা</td>
+        <td class="cell-bn" style="font-weight:900">ছেলেমেয়েদের একেবারে নিমেষে পরিশেষে আরেকটি প্রত্যেকটি বিকেলে সবুজের সমারোহে</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ৈ</span> (Oi-Kar) · 100 Thin (v1.1 Fix)</td>
+        <td class="cell-bn" style="font-weight:100">কৈ খৈ গৈ চৈ জৈ তৈ দৈ নৈ পৈ বৈ ভৈ মৈ যৈ রৈ লৈ শৈ সৈ হৈ · বৈশাখ মৈত্রী শৈলী তৈরি সৈনিক</td>
+        <td class="cell-bn" style="font-weight:100">অবৈধ অকৈশোর নৈর্ব্যক্তিক অনৈতিক অবৈতনিক অমৈত্রী কুশৈলী অতৈরি অসৈনিক হিতৈষী</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ৈ</span> (Oi-Kar) · 400 &amp; 600</td>
+        <td class="cell-bn" style="font-weight:400">কৈ খৈ গৈ চৈ জৈ তৈ দৈ নৈ পৈ বৈ ভৈ মৈ যৈ রৈ লৈ শৈ সৈ হৈ · বৈশাখ মৈত্রী শৈলী তৈরি সৈনিক</td>
+        <td class="cell-bn" style="font-weight:600">অবৈধ অকৈশোর নৈর্ব্যক্তিক অনৈতিক অবৈতনিক অমৈত্রী কুশৈলী অতৈরি অসৈনিক হিতৈষী</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ো</span> (O-Kar) · 400 &amp; 500</td>
+        <td class="cell-bn" style="font-weight:400">কো খো গো ঘো চো ছো জো টো ডো তো দো ধো নো পো ফো বো ভো মো যো রো লো শো ষো সো হো</td>
+        <td class="cell-bn" style="font-weight:500">আলোয় সূর্যোদয় মনোযোগ ভালোবাসা কাপড়চোপড় ছোটো বড়ো পুরোহিত অশোভন সবুজের সমারোহে</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ৌ</span> (Ou-Kar) · 400 &amp; 700</td>
+        <td class="cell-bn" style="font-weight:400">কৌ খৌ গৌ চৌ জৌ তৌ দৌ নৌ পৌ বৌ ভৌ মৌ যৌ রৌ লৌ শৌ সৌ হৌ · কৌতূহল গৌরব যৌবন মৌমাছি সৌন্দর্য</td>
+        <td class="cell-bn" style="font-weight:700">সার্বভৌমত্বের অকৌতূহল অগৌরব অযৌক্তিক অমৌলিক অসৌজন্যে ভৌগোলিক পৌরাণিক আলোকোজ্জ্বল</td>
+      </tr>
+      <tr>
+        <td class="lbl"><span class="bn">ে</span> + র-ফলা &amp; শ &amp; Punct.</td>
+        <td class="cell-bn" style="font-weight:400">প্রেম ক্রেতা শ্রেণী গ্রাম্য ট্রেড ড্রেন ফ্রেশ ব্রেক শ্রোতা · "কে" 'দেশ' (বেলা) —সেই -তে</td>
+        <td class="cell-bn" style="font-weight:400">সুপ্রেরণা বিক্রেতা অশ্রেণী বিশেষ অবশেষে দেশের বিশ্লেষণে সংশ্লেষণে "আলোয়" (সূর্যোদয়)</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="footer">Shurjo Studio v1.100 Bangla Combination Verification · Page 1 of 3</div>
+
+  <div class="page-break"></div>
+
+  <h2>2. All 11 Vowel Signs (<span class="bn">কার-চিহ্ন</span>) Across Full-Matra, Open-Matra &amp; Partial-Matra Consonants</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:18%">Consonant Class</th>
+        <th style="width:82%">Complete Vowel Sign Progression (<span class="bn">া ি ী ু ূ ৃ ে ৈ ো ৌ ঁ ং ঃ ্</span>)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="lbl">ক (Full-Matra · 400)</td><td class="cell-bn" style="font-weight:400">ক কা কি কী কু কূ কৃ কে কৈ কো কৌ কঁ কং কঃ ক্ত · কাকা কিকি কুকূ কেকৈ কোকৌ</td></tr>
+      <tr><td class="lbl">খ (Open-Matra · 500)</td><td class="cell-bn" style="font-weight:500">খ খা খি খী খু খূ খৃ খে খৈ খো খৌ খঁ খং খঃ খ্য · খাখা খিখী খুখূ খেখৈ খোখৌ</td></tr>
+      <tr><td class="lbl">গ (Semi-Matra · 600)</td><td class="cell-bn" style="font-weight:600">গ গা গি গী গু গূ গৃ গে গৈ গো গৌ গঁ গং গঃ গ্ধ · গাগা গিগী গুগূ গেগৈ গোগৌ</td></tr>
+      <tr><td class="lbl">ঘ &amp; চ &amp; ছ (400)</td><td class="cell-bn" style="font-weight:400">ঘ ঘা ঘি ঘী ঘু ঘূ ঘৃ ঘে ঘৈ ঘো ঘৌ · চ চা চি চী চু চূ চে চৈ চো চৌ · ছ ছা ছি ছী ছু ছূ ছে ছৈ ছো ছৌ</td></tr>
+      <tr><td class="lbl">জ &amp; ট &amp; ঠ (500)</td><td class="cell-bn" style="font-weight:500">জ জা জি জী জু জূ জৃ জে জৈ জো জৌ · ট টা টি টী টু টূ টে টৈ টো টৌ · ঠ ঠা ঠি ঠী ঠু ঠূ ঠে ঠৈ ঠো ঠৌ</td></tr>
+      <tr><td class="lbl">ড &amp; ঢ &amp; ণ (600)</td><td class="cell-bn" style="font-weight:600">ড ডা ডি ডী ডু ডূ ডে ডৈ ডো ডৌ · ঢ ঢা ঢি ঢী ঢু ঢূ ঢে ঢৈ ঢো ঢৌ · ণ ণা ণি ণী ণু ণূ ণে ণৈ ণো ণৌ</td></tr>
+      <tr><td class="lbl">ত &amp; থ &amp; দ (400)</td><td class="cell-bn" style="font-weight:400">ত তা তি তী তু তূ তৃ তে তৈ তো তৌ · থ থা থি থী থু থূ থে থৈ থো থৌ · দ দা দি দী দু দূ দৃ দে দৈ দো দৌ</td></tr>
+      <tr><td class="lbl">ধ &amp; ন &amp; প (500)</td><td class="cell-bn" style="font-weight:500">ধ ধা ধি ধী ধু ধূ ধৃ ধে ধৈ ধো ধৌ · ন না নি নী নু নূ নৃ নে নৈ নো নৌ · প পা পি পী পু পূ পৃ পে পৈ পো পৌ</td></tr>
+      <tr><td class="lbl">ফ &amp; ব &amp; ভ (700)</td><td class="cell-bn" style="font-weight:700">ফ ফা ফি ফী ফু ফূ ফে ফৈ ফো ফৌ · ব বা বি বী বু বূ বৃ বে বৈ বো বৌ · ভ ভা ভি ভী ভু ভূ ভৃ ভে ভৈ ভো ভৌ</td></tr>
+      <tr><td class="lbl">ম &amp; য &amp; র (400)</td><td class="cell-bn" style="font-weight:400">ম মা মি মী মু মূ মৃ মে মৈ মো মৌ · য যা যি যী যু যূ যে যৈ যো যৌ · র রা রি রী রু রূ রে রৈ রো রৌ</td></tr>
+      <tr><td class="lbl">ল &amp; শ &amp; ষ (500)</td><td class="cell-bn" style="font-weight:500">ল লা লি লী লু লূ লে লৈ লো লৌ · শ শা শি শী শু শূ শৃ শে শৈ শো শৌ · ষ ষা ষি ষী ষু ষূ ষে ষৈ ষো ষৌ</td></tr>
+      <tr><td class="lbl">স &amp; হ &amp; ড়/ঢ়/য় (600)</td><td class="cell-bn" style="font-weight:600">স সা সি সী সু সূ সৃ সে সৈ সো সৌ · হ হা হি হী হু হূ হৃ হে হৈ হো হৌ · ড় ড়া ড়ি ড়ু ড়ে · য় য়া য়ি য়ু য়ে য়ো</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Contextual ই-কার (ি), ঈ-কার (ী), উ-কার (ু), ঊ-কার (ূ), ঋ-কার (ৃ) &amp; ফলা / রেফ Combinations</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:18%">Shaping Rule / Feature</th>
+        <th style="width:82%">Test Words &amp; Contextual Syllables Across Weights</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="lbl">Contextual ি &amp; ী (pres/psts)</td>
+        <td class="cell-bn" style="font-weight:400">মণি নিধি সমৃদ্ধি পুষ্পিত অঙ্কিত কম্পিত বিস্ফোরণ নিষ্পাপ টি চিঠি মিষ্টি বৃষ্টি সৃষ্টি ভিখারি কুষ্টিয়া স্টিকার ডিস্ট্রিক্ট · কী নদী নারী পাখী সখী গীত বাণী রজনী তরণী ষষ্ঠী গোষ্ঠী সাথী পীড়া শীষ কাশী</td>
+      </tr>
+      <tr>
+        <td class="lbl">Thin 100 ী Join (v1.1 Fix)</td>
+        <td class="cell-bn" style="font-weight:100">নীল নীরব নীতিন মীনা মীরার সীমা সীমান্ত সীরাত কীট নদী নারী পাখী শীষ কাশী · <span style="font-style:italic">নীরব মীনা সীমা অবৈধ</span></td>
+      </tr>
+      <tr>
+        <td class="lbl">Ligature &amp; Contextual ু/ূ/ৃ</td>
+        <td class="cell-bn" style="font-weight:500">গুরু শুভ শুরু হৃদয় কিন্তু জন্তু বস্তু প্রস্তুত শত্রু ধ্রুব রুপালি রূপকথা গুরুত্ব ভ্রুক্ষেপ অশ্রু দ্রুত ক্রুদ্ধ ধ্রুবতারা টুকরো ডুবুরি ঝাড়ু গুঁড়ো চূড়ান্ত বকুল ফুল সূর্যমুখী পৃথিবী কৃষক বৃক্ষ অমৃত সৃষ্টি দৃষ্টি</td>
+      </tr>
+      <tr>
+        <td class="lbl">য-ফলা, র-ফলা &amp; ব-ফলা</td>
+        <td class="cell-bn" style="font-weight:400">ব্যাখ্যা অধ্যায় ন্যায় ব্যবসা শ্যামল হ্যাঁ খ্যাতি ত্যাগ ক্যানভাস · প্রথম গ্রাম প্রাণ প্রিয় ভ্রমণ শ্রম হ্রদ কেন্দ্র চন্দ্র সমুদ্র · স্বাধীন স্বদেশ ত্বক ধ্বনি প্রজ্বলিত উজ্জ্বল সান্ত্বনা দ্বন্দ্ব তত্ত্ব</td>
+      </tr>
+      <tr>
+        <td class="lbl">রেফ (র্) + Kars + চন্দ্রবিন্দু (ঁ)</td>
+        <td class="cell-bn" style="font-weight:600">র্ক র্খ র্গ র্ঘ র্চ র্ছ র্জ র্ঝ র্ট র্ঠ র্ড র্ণ র্ত র্থ র্দ র্ধ র্ন র্প র্ফ র্ব র্ভ র্ম র্য র্ল র্শ র্ষ র্স র্হ · র্কি র্কী র্কু র্কে র্কৈ র্কো র্কৌ · আর্দ্র গর্ব সূর্য কার্তিক দুর্নিবার · চাঁদ বাঁশ ছোঁয়া ফোঁটা হ্যাঁ গাঁও সাঁতার আঁধার</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="footer">Shurjo Studio v1.100 Bangla Combination Verification · Page 2 of 3</div>
+
+  <div class="page-break"></div>
+
+  <h2>4. Exhaustive Bangla Conjunct (<span class="bn">যুক্তবর্ণ</span>) Inventory &amp; Vowel-Attached Conjuncts</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:18%">Consonant Group</th>
+        <th style="width:82%">All Supported 2-Consonant &amp; 3-Consonant Conjuncts + With Vowel Kars (<span class="bn">ে, ো, ি, ী, ু, ূ</span>)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="lbl">ক-বর্গ (Velars · 400)</td>
+        <td class="cell-bn" style="font-weight:400">ক্ক ক্ট ক্ত ক্ত্র ক্ন ক্ব ক্ম ক্য ক্র ক্ল ক্ষ ক্ষ্ণ ক্ষ্ব ক্ষ্ম ক্ষ্য ক্স · খ্য খ্র · গ্গ গ্ণ গ্ধ গ্ধ্র গ্ন গ্ব গ্ম গ্য গ্র গ্ল · ঘ্ন ঘ্র · ঙ্ক ঙ্ক্ত ঙ্ক্ষ ঙ্খ ঙ্গ ঙ্ঘ ঙ্ম · ক্তে ক্তো ক্ষে ক্ষো ক্ষি ক্ষী ক্ষু ক্রে ক্রো গ্ধে ঙ্গে ঙ্গো</td>
+      </tr>
+      <tr>
+        <td class="lbl">চ-বর্গ (Palatals · 500)</td>
+        <td class="cell-bn" style="font-weight:500">চ্চ চ্ছ চ্ছ্ব চ্ছ্র চ্ঞ চ্ব চ্য · জ্জ জ্জ্ব জ্ঝ জ্ঞ জ্ব জ্য জ্র · ঞ্চ ঞ্ছ ঞ্জ ঞ্ঝ · চ্ছে চ্ছো চ্ছি চ্ছু জ্জে জ্জো জ্ঞে জ্ঞো জ্ঞা ঞ্চে ঞ্জো ঞ্জি ঞ্জু</td>
+      </tr>
+      <tr>
+        <td class="lbl">ট-বর্গ (Retroflex · 500)</td>
+        <td class="cell-bn" style="font-weight:500">ট্ট ট্ব ট্ম ট্য ট্র · ঠ্য · ড্ড ড্ব ড্য ড্র · ঢ্য ঢ্র · ণ্ট ণ্ঠ ণ্ড ণ্ড্র ণ্ঢ ণ্ণ ণ্ব ণ্ম ণ্য · ট্টে ট্টো ট্রে ট্রো ড্ডে ড্রো ণ্টো ণ্ঠে ণ্ডে ণ্ডো ণ্ণো</td>
+      </tr>
+      <tr>
+        <td class="lbl">ত-বর্গ (Dentals · 600)</td>
+        <td class="cell-bn" style="font-weight:600">ত্ত ত্ত্ব ত্থ ত্ন ত্ব ত্ম ত্য ত্র · থ্ব থ্য থ্র · দ্গ দ্ঘ দ্দ দ্দ্ব দ্ধ দ্ভব দ্ভ দ্ভ্র দ্ম দ্য দ্র · ধ্ন ধ্ব ধ্ম ধ্য ধ্র · ন্ট ন্ঠ ন্ড ন্ত ন্ত্ব ন্ত্র ন্থ ন্দ ন্দ্র ন্ধ ন্ধ্র ন্ন ন্ব ন্ম ন্য ন্স · ত্তে ত্তো ত্রে ত্রো দ্ধে দ্ধো দ্রে দ্রো ন্তে ন্তো ন্দে ন্দো ন্ধে ন্ধো ন্নে</td>
+      </tr>
+      <tr>
+        <td class="lbl">প-বর্গ (Labials · 600)</td>
+        <td class="cell-bn" style="font-weight:600">প্ট প্ত প্ন প্প প্ল প্স প্য প্র · ফ্ল ফ্য ফ্র · ব্জ ব্দ ব্ধ ব্ব ব্ল ব্য ব্র · ভ্ব ভ্য ভ্র · ম্ন ম্প ম্প্র ম্ফ ম্ব ম্ব্র ম্ভ ম্ভ্র ম্ম ম্ল ম্য ম্র · প্তে প্তো প্রে প্রো ব্দে ব্ধে ব্লে ব্রো ম্পে ম্পো ম্বে ম্ভে ম্মে</td>
+      </tr>
+      <tr>
+        <td class="lbl">অন্তঃস্থ ও উষ্ম (700)</td>
+        <td class="cell-bn" style="font-weight:700">ল্ক ল্গ ল্ট ল্ড ল্প ল্ফ ল্ব ল্ভ ল্ম ল্ল ল্য · শ্চ শ্ছ শ্ন শ্ব শ্ম শ্য শ্র শ্ল · ষ্ক ষ্ট ষ্ট্র ষ্ঠ ষ্ণ ষ্প ষ্প্র ষ্ব ষ্ম ষ্য · স্ক স্খ স্ট স্ত স্ত্ব স্ত্র স্থ স্ন স্প স্প্র স্প্ল স্ফ স্ব স্ম স্য স্র স্ল · হ্ণ হ্ন হ্ব হ্ম হ্য হ্র হ্ল · ড়্গ · ল্পে ল্লো শ্চে শ্বে শ্রে ষ্টে ষ্টো ষ্ঠে স্তে স্ত্রো স্থে স্পে স্ফো হ্মে</td>
+      </tr>
+      <tr>
+        <td class="lbl">10° Oblique Stress Test (100, 400, 700, 900)</td>
+        <td class="cell-bn" style="font-style:italic">
+          <span style="font-weight:100">১০০: থেকে দেখে অবৈধ নীরব আলোয় সূর্যোদয় ক্ষুদ্রাতিক্ষুদ্র সংস্কৃতি © ® ÷ ৳</span> ·
+          <span style="font-weight:400">৪০০: থেকে দেখে অবৈধ নীরব আলোয় সূর্যোদয় ক্ষুদ্রাতিক্ষুদ্র সংস্কৃতি © ® ÷ ৳</span> ·
+          <span style="font-weight:700">৭০০: থেকে দেখে অবৈধ নীরব আলোয় সূর্যোদয় ক্ষুদ্রাতিক্ষুদ্র সংস্কৃতি © ® ÷ ৳</span> ·
+          <span style="font-weight:900">৯০০: থেকে দেখে অবৈধ নীরব আলোয় সূর্যোদয় ক্ষুদ্রাতিক্ষুদ্র সংস্কৃতি © ® ÷ ৳</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="footer">Shurjo Studio v1.100 Bangla Combination Verification · Page 3 of 3</div>
+</body>
+</html>

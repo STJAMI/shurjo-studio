@@ -5534,5 +5534,173 @@
       "glyph_class": "latin_digits",
       "headline_coverage": 0.122
     }
+  },
+  "version": "1.100",
+  "v1_1_improvements": {
+    "micro_contours_cleaned": {
+      "Thin": {
+        "upright": 3,
+        "oblique": 3
+      },
+      "ExtraLight": {
+        "upright": 5,
+        "oblique": 5
+      },
+      "Light": {
+        "upright": 5,
+        "oblique": 5
+      },
+      "Regular": {
+        "upright": 7,
+        "oblique": 7
+      },
+      "Medium": {
+        "upright": 0,
+        "oblique": 0
+      },
+      "SemiBold": {
+        "upright": 7,
+        "oblique": 7
+      },
+      "Bold": {
+        "upright": 721,
+        "oblique": 721
+      },
+      "ExtraBold": {
+        "upright": 2,
+        "oblique": 2
+      },
+      "Black": {
+        "upright": 2,
+        "oblique": 2
+      }
+    },
+    "nested_islands_fixed": [
+      "copyright",
+      "registered"
+    ],
+    "unbolded_in_700_fixed": [
+      "bn.raphala",
+      "dagger",
+      "daggerdbl",
+      "degree",
+      "divide",
+      "guilsinglleft",
+      "guilsinglright",
+      "registered",
+      "uni098C",
+      "uni09C4",
+      "uni09E1",
+      "uni09E2",
+      "uni09E3",
+      "uni09F6",
+      "uni09F8",
+      "uni09F9",
+      "uni09FA",
+      "uni09FB"
+    ],
+    "low_contrast_calibrated": [
+      "ampersand",
+      "asterisk",
+      "backslash",
+      "braceleft",
+      "braceright",
+      "copyright",
+      "dollar",
+      "numbersign",
+      "percent",
+      "plus",
+      "quotedbl",
+      "quotesingle",
+      "sterling",
+      "sterling2",
+      "trademark"
+    ],
+    "pinhole_unfrozen": [
+      "bn.asamib.ra",
+      "bn.g.da",
+      "bn.h.ukaar",
+      "bn.kh.ra",
+      "bn.n.t.ukaar",
+      "bn.ng.k.ra",
+      "bn.nn.ra",
+      "bn.p.t.ukaar",
+      "bn.reph.iikaar",
+      "bn.s.t.ukaar",
+      "bn.ss.ma",
+      "bn.t.t.ba",
+      "bn.t.ta",
+      "uni09F3"
+    ],
+    "matra_fixes": [
+      "uni09C8 (100/200 right matra extension)",
+      "uni09C0 (100 left matra bevel extension; 800/900 xMax shift)",
+      "uni09A8/uni09AE/uni09B8 (100 right matra bevel extension)"
+    ],
+    "v1_1_adaptive_limits": [
+      {
+        "glyph": "bn.raphala",
+        "weight": 100,
+        "t_target": -0.7,
+        "t_safe": -0.681,
+        "mode": "v1.1_monotonic_400"
+      },
+      {
+        "glyph": "degree",
+        "weight": 100,
+        "t_target": -0.7,
+        "t_safe": -0.635,
+        "mode": "v1.1_monotonic_400"
+      },
+      {
+        "glyph": "uni09C4",
+        "weight": 100,
+        "t_target": -0.7,
+        "t_safe": -0.068,
+        "mode": "v1.1_monotonic_400"
+      },
+      {
+        "glyph": "uni09C4",
+        "weight": 200,
+        "t_target": -0.506,
+        "t_safe": -0.068,
+        "mode": "v1.1_monotonic_400"
+      },
+      {
+        "glyph": "uni09C4",
+        "weight": 300,
+        "t_target": -0.277,
+        "t_safe": -0.068,
+        "mode": "v1.1_monotonic_400"
+      },
+      {
+        "glyph": "bn.asamib.ra",
+        "weight": 600,
+        "t_target": 0.667,
+        "t_safe": 0.794,
+        "mode": "v1.1_unfrozen_C2"
+      },
+      {
+        "glyph": "bn.n.t.ukaar",
+        "weight": 100,
+        "t_target": -0.7,
+        "t_safe": -0.693,
+        "mode": "v1.1_unfrozen_C2"
+      },
+      {
+        "glyph": "bn.nn.ra",
+        "weight": 100,
+        "t_target": -0.7,
+        "t_safe": -0.606,
+        "mode": "v1.1_unfrozen_C2"
+      },
+      {
+        "glyph": "bn.p.t.ukaar",
+        "weight": 100,
+        "t_target": -0.7,
+        "t_safe": -0.591,
+        "mode": "v1.1_unfrozen_C2"
+      }
+    ]
   }
 }
