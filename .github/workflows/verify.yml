@@ -18,10 +18,5 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install verification dependencies
-        run: |
-          uv venv --python 3.12 .venv
-          uv pip install --python .venv/bin/python "fonttools[woff]" uharfbuzz
-
       - name: Run exhaustive font & shaping verification suite
-        run: .venv/bin/python scripts/verify_pack.py
+        run: uv run --python 3.12 --with "fonttools[woff]" --with uharfbuzz python scripts/verify_pack.py
