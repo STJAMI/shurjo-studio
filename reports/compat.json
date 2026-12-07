@@ -1,0 +1,5538 @@
+{
+  "summary": {
+    "C0": 48,
+    "C1": 0,
+    "C2": 506
+  },
+  "glyph_classes": {
+    "latin_digits": 113,
+    "mark": 102,
+    "full_matra": 32,
+    "partial_matra": 6,
+    "open_aperture": 19,
+    "conjunct": 282
+  },
+  "adaptive_limits_triggered": [
+    {
+      "glyph": "at",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.626,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "dagger",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.391,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "daggerdbl",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.391,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "trademark",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.5,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "degree",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": 0.0,
+      "mode": "C0"
+    },
+    {
+      "glyph": "divide",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.112,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni0985",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.55,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni0986",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.511,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni0987",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.623,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni0988",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.648,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni0989",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.596,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni098A",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.626,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni098B",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.571,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni098F",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.621,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni0990",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.621,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni0995",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.58,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni099A",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.618,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni099B",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.547,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni099C",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.67,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni099D",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.525,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni099E",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.588,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni099F",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.623,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09A1",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.596,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09A3",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.651,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09A5",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.626,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09A7",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.637,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09A8",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.588,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09AB",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.629,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09AC",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.667,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09AE",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.623,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09AF",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.64,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09B0",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.667,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09B2",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.52,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09B7",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.629,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09B8",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.604,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09B9",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.678,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09BD",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.675,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09BE",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.678,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09C4",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.036,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09CB",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.678,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09CC",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.678,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09E0",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.525,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09F0",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.667,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09F1",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.667,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09F3",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.033,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.nn.ra",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.008,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.rr.ra",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.53,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.sh.ba",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.58,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ng.gh.ra",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.561,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.j.j.ba",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.544,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.t.la",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.591,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.d.ma",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.643,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.n.ma",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.664,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.l.g.ukaar",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.607,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.l.bha",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.591,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ss.ma",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.082,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.s.la",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.599,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.h.la",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.645,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.candrabindu.aakaar",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.678,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.rra.alt",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.591,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ss.tth.iikaar",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.651,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ss.tt.r.ikaar",
+      "weight": 100,
+      "t_target": -0.7,
+      "t_safe": -0.667,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "dagger",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": -0.393,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "daggerdbl",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": -0.391,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "degree",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": 0.0,
+      "mode": "C0"
+    },
+    {
+      "glyph": "divide",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": -0.115,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09C4",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": -0.036,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09F3",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": -0.034,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ss.ma",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": -0.083,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.h.ukaar",
+      "weight": 200,
+      "t_target": -0.506,
+      "t_safe": -0.036,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "degree",
+      "weight": 300,
+      "t_target": -0.277,
+      "t_safe": 0.0,
+      "mode": "C0"
+    },
+    {
+      "glyph": "divide",
+      "weight": 300,
+      "t_target": -0.277,
+      "t_safe": -0.115,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09C4",
+      "weight": 300,
+      "t_target": -0.277,
+      "t_safe": -0.035,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09F3",
+      "weight": 300,
+      "t_target": -0.277,
+      "t_safe": -0.035,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.nn.ra",
+      "weight": 300,
+      "t_target": -0.277,
+      "t_safe": -0.01,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ss.ma",
+      "weight": 300,
+      "t_target": -0.277,
+      "t_safe": -0.083,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.h.ukaar",
+      "weight": 300,
+      "t_target": -0.277,
+      "t_safe": -0.035,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09C4",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.962,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09F3",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.965,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.kh.ra",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.895,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.asamib.ra",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.914,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.g.da",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.962,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ng.k.ta",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.87,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ng.k.ra",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.977,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ng.gh.ra",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.697,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.t.ta",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.96,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.t.t.ba",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.956,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.n.t.ukaar",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.957,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.p.t.ukaar",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.957,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.s.t.ukaar",
+      "weight": 600,
+      "t_target": 0.667,
+      "t_safe": 0.953,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09C0",
+      "weight": 800,
+      "t_target": 1.241,
+      "t_safe": 1.081,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.kh.ra",
+      "weight": 800,
+      "t_target": 1.241,
+      "t_safe": 1.0,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ng.k.ra",
+      "weight": 800,
+      "t_target": 1.241,
+      "t_safe": 1.0,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.d.bha",
+      "weight": 800,
+      "t_target": 1.241,
+      "t_safe": 1.219,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.reph.iikaar",
+      "weight": 800,
+      "t_target": 1.241,
+      "t_safe": 1.008,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "uni09C0",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.081,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.kh.ra",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.0,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.asamib.ra2",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.33,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ng.k.ra",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.0,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.ng.k.ss.ra",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.222,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.dd.ga",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.222,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.dd.ma",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.404,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.rr.ga",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.222,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.d.ga",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.384,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.p.la",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.296,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.reph.iikaar",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.007,
+      "mode": "C2_fallback"
+    },
+    {
+      "glyph": "bn.initaikaar2",
+      "weight": 900,
+      "t_target": 1.47,
+      "t_safe": 1.411,
+      "mode": "C2_fallback"
+    }
+  ],
+  "glyphs": {
+    ".notdef": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": ".notdef",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    ".null": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": ".null",
+      "unicode": [
+        "U+0000"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni000D": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "uni000D",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "space": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "space",
+      "unicode": [
+        "U+0020"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "exclam": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([13, 20] vs [24, 20])",
+      "glyph_name": "exclam",
+      "unicode": [
+        "U+0021"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.953
+    },
+    "quotedbl": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([13, 13] vs [14, 15])",
+      "glyph_name": "quotedbl",
+      "unicode": [
+        "U+0022"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.561
+    },
+    "numbersign": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([56, 4] vs [64, 4])",
+      "glyph_name": "numbersign",
+      "unicode": [
+        "U+0023"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.195
+    },
+    "dollar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([65, 14, 11] vs [71, 16, 11])",
+      "glyph_name": "dollar",
+      "unicode": [
+        "U+0024"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.55
+    },
+    "percent": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([15, 20, 20, 20, 20] vs [14, 20, 22, 20, 22])",
+      "glyph_name": "percent",
+      "unicode": [
+        "U+0025"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.42
+    },
+    "ampersand": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([87, 20, 14] vs [91, 20, 19])",
+      "glyph_name": "ampersand",
+      "unicode": [
+        "U+0026"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.224
+    },
+    "quotesingle": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([13] vs [15])",
+      "glyph_name": "quotesingle",
+      "unicode": [
+        "U+0027"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.802
+    },
+    "parenleft": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20] vs [25])",
+      "glyph_name": "parenleft",
+      "unicode": [
+        "U+0028"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.335
+    },
+    "parenright": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([23] vs [25])",
+      "glyph_name": "parenright",
+      "unicode": [
+        "U+0029"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.321
+    },
+    "asterisk": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([48] vs [50])",
+      "glyph_name": "asterisk",
+      "unicode": [
+        "U+002A"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.399
+    },
+    "plus": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([30] vs [32])",
+      "glyph_name": "plus",
+      "unicode": [
+        "U+002B"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "comma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([25] vs [30])",
+      "glyph_name": "comma",
+      "unicode": [
+        "U+002C"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "hyphen": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([12] vs [14])",
+      "glyph_name": "hyphen",
+      "unicode": [
+        "U+002D"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "period": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "period",
+      "unicode": [
+        "U+002E"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "slash": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "slash",
+      "unicode": [
+        "U+002F"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.228
+    },
+    "colon": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "colon",
+      "unicode": [
+        "U+003A"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "semicolon": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 25] vs [20, 30])",
+      "glyph_name": "semicolon",
+      "unicode": [
+        "U+003B"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "less": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "less",
+      "unicode": [
+        "U+003C"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "equal": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([12, 10] vs [14, 14])",
+      "glyph_name": "equal",
+      "unicode": [
+        "U+003D"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "greater": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "greater",
+      "unicode": [
+        "U+003E"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "question": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([57, 20] vs [59, 20])",
+      "glyph_name": "question",
+      "unicode": [
+        "U+003F"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.711
+    },
+    "at": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([108, 25] vs [106, 23])",
+      "glyph_name": "at",
+      "unicode": [
+        "U+0040"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.443
+    },
+    "bracketleft": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([14] vs [16])",
+      "glyph_name": "bracketleft",
+      "unicode": [
+        "U+005B"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.374
+    },
+    "backslash": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "backslash",
+      "unicode": [
+        "U+005C"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.225
+    },
+    "bracketright": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "bracketright",
+      "unicode": [
+        "U+005D"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.375
+    },
+    "asciicircum": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "asciicircum",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.249
+    },
+    "underscore": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([11] vs [14])",
+      "glyph_name": "underscore",
+      "unicode": [
+        "U+005F"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "braceleft": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([59] vs [63])",
+      "glyph_name": "braceleft",
+      "unicode": [
+        "U+007B"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.291
+    },
+    "bar": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "bar",
+      "unicode": [
+        "U+007C"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 1.0
+    },
+    "braceright": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([59] vs [63])",
+      "glyph_name": "braceright",
+      "unicode": [
+        "U+007D"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.293
+    },
+    "asciitilde": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "asciitilde",
+      "unicode": [
+        "U+007E"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "endash": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([11] vs [14])",
+      "glyph_name": "endash",
+      "unicode": [
+        "U+2013"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "emdash": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([10] vs [17])",
+      "glyph_name": "emdash",
+      "unicode": [
+        "U+2014"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "quoteleft": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([27] vs [34])",
+      "glyph_name": "quoteleft",
+      "unicode": [
+        "U+2018"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.948
+    },
+    "quoteright": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([27] vs [34])",
+      "glyph_name": "quoteright",
+      "unicode": [
+        "U+2019"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.47
+    },
+    "quotesinglbase": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([25] vs [30])",
+      "glyph_name": "quotesinglbase",
+      "unicode": [
+        "U+201A"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "quotedblleft": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([27, 27] vs [34, 34])",
+      "glyph_name": "quotedblleft",
+      "unicode": [
+        "U+201C"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.717
+    },
+    "quotedblright": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([27, 27] vs [34, 34])",
+      "glyph_name": "quotedblright",
+      "unicode": [
+        "U+201D"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.362
+    },
+    "quotedblbase": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([27, 27] vs [34, 34])",
+      "glyph_name": "quotedblbase",
+      "unicode": [
+        "U+201E"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "dagger": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([81] vs [85])",
+      "glyph_name": "dagger",
+      "unicode": [
+        "U+2020"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.117
+    },
+    "daggerdbl": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([137] vs [144])",
+      "glyph_name": "daggerdbl",
+      "unicode": [
+        "U+2021"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.123
+    },
+    "bullet": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "bullet",
+      "unicode": [
+        "U+2022"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "ellipsis": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "ellipsis",
+      "unicode": [
+        "U+2026"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "perthousand": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "perthousand",
+      "unicode": [
+        "U+2030"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.287
+    },
+    "guilsinglleft": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([38] vs [41])",
+      "glyph_name": "guilsinglleft",
+      "unicode": [
+        "U+2039"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "guilsinglright": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([38] vs [40])",
+      "glyph_name": "guilsinglright",
+      "unicode": [
+        "U+203A"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "sterling": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([93] vs [106])",
+      "glyph_name": "sterling",
+      "unicode": [
+        "U+00A3"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.443
+    },
+    "registered": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 20, 44, 11] vs [20, 20, 47, 11])",
+      "glyph_name": "registered",
+      "unicode": [
+        "U+00AE"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.256
+    },
+    "copyright": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "copyright",
+      "unicode": [
+        "U+00A9"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.292
+    },
+    "trademark": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([44, 76] vs [47, 74])",
+      "glyph_name": "trademark",
+      "unicode": [
+        "U+2122"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.272
+    },
+    "tilde": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "tilde",
+      "unicode": [
+        "U+02DC"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "yen": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([101] vs [103])",
+      "glyph_name": "yen",
+      "unicode": [
+        "U+00A5"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.546
+    },
+    "Euro": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([69] vs [73])",
+      "glyph_name": "Euro",
+      "unicode": [
+        "U+20AC"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.405
+    },
+    "sterling2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([93] vs [106])",
+      "glyph_name": "sterling2",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.443
+    },
+    "uni20B9": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([50] vs [49])",
+      "glyph_name": "uni20B9",
+      "unicode": [
+        "U+20B9"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.738
+    },
+    "degree": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "degree",
+      "unicode": [
+        "U+00B0"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.154
+    },
+    "divide": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([12, 7, 12] vs [12, 11, 12])",
+      "glyph_name": "divide",
+      "unicode": [
+        "U+00F7"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "exclamdown": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "exclamdown",
+      "unicode": [
+        "U+00A1"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "questiondown": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "questiondown",
+      "unicode": [
+        "U+00BF"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "minus": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "minus",
+      "unicode": [
+        "U+2212"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "plusminus": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "plusminus",
+      "unicode": [
+        "U+00B1"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.12
+    },
+    "multiply": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "multiply",
+      "unicode": [
+        "U+00D7"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "guillemotleft": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "guillemotleft",
+      "unicode": [
+        "U+00AB"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "guillemotright": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "guillemotright",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "circumflex": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "circumflex",
+      "unicode": [
+        "U+02C6"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "grave": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "grave",
+      "unicode": [
+        "U+0060"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "germandbls": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "germandbls",
+      "unicode": [
+        "U+00DF"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "guillemotright.1": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "guillemotright.1",
+      "unicode": [
+        "U+00BB"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.485
+    },
+    "arrowleft": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "arrowleft",
+      "unicode": [
+        "U+2190"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.229
+    },
+    "arrowright": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "arrowright",
+      "unicode": [
+        "U+2192"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.229
+    },
+    "uni200C": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "uni200C",
+      "unicode": [
+        "U+200C"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni200D": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "uni200D",
+      "unicode": [
+        "U+200D"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni25CC": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "uni25CC",
+      "unicode": [
+        "U+25CC"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni0981": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([14, 23] vs [20, 29])",
+      "glyph_name": "uni0981",
+      "unicode": [
+        "U+0981"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni0982": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 17, 15] vs [20, 20, 19])",
+      "glyph_name": "uni0982",
+      "unicode": [
+        "U+0982"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.536
+    },
+    "uni0983": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 17, 20, 17] vs [20, 19, 20, 19])",
+      "glyph_name": "uni0983",
+      "unicode": [
+        "U+0983"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.702
+    },
+    "uni0985": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 6)",
+      "glyph_name": "uni0985",
+      "unicode": [
+        "U+0985"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni0986": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 3)",
+      "glyph_name": "uni0986",
+      "unicode": [
+        "U+0986"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 0.97
+    },
+    "uni0987": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "uni0987",
+      "unicode": [
+        "U+0987"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 0.905
+    },
+    "uni0988": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([139] vs [150])",
+      "glyph_name": "uni0988",
+      "unicode": [
+        "U+0988"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni0989": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([116] vs [133])",
+      "glyph_name": "uni0989",
+      "unicode": [
+        "U+0989"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni098A": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([152] vs [154])",
+      "glyph_name": "uni098A",
+      "unicode": [
+        "U+098A"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni098B": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "uni098B",
+      "unicode": [
+        "U+098B"
+      ],
+      "glyph_class": "partial_matra",
+      "headline_coverage": 0.653
+    },
+    "uni098C": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([92] vs [100])",
+      "glyph_name": "uni098C",
+      "unicode": [
+        "U+098C"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.162
+    },
+    "uni098F": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([89] vs [94])",
+      "glyph_name": "uni098F",
+      "unicode": [
+        "U+098F"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.315
+    },
+    "uni0990": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([135] vs [141])",
+      "glyph_name": "uni0990",
+      "unicode": [
+        "U+0990"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.361
+    },
+    "uni0993": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([95] vs [101])",
+      "glyph_name": "uni0993",
+      "unicode": [
+        "U+0993"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.237
+    },
+    "uni0994": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([142] vs [139])",
+      "glyph_name": "uni0994",
+      "unicode": [
+        "U+0994"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.303
+    },
+    "uni0995": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([68, 18] vs [71, 17])",
+      "glyph_name": "uni0995",
+      "unicode": [
+        "U+0995"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni0996": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 3)",
+      "glyph_name": "uni0996",
+      "unicode": [
+        "U+0996"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.472
+    },
+    "uni0997": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([99] vs [97])",
+      "glyph_name": "uni0997",
+      "unicode": [
+        "U+0997"
+      ],
+      "glyph_class": "partial_matra",
+      "headline_coverage": 0.695
+    },
+    "uni0998": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 6)",
+      "glyph_name": "uni0998",
+      "unicode": [
+        "U+0998"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni0999": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([96, 17] vs [107, 17])",
+      "glyph_name": "uni0999",
+      "unicode": [
+        "U+0999"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.423
+    },
+    "uni099A": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([40, 19] vs [39, 26])",
+      "glyph_name": "uni099A",
+      "unicode": [
+        "U+099A"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni099B": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([78, 20] vs [88, 19])",
+      "glyph_name": "uni099B",
+      "unicode": [
+        "U+099B"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 0.947
+    },
+    "uni099C": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "uni099C",
+      "unicode": [
+        "U+099C"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni099D": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 4)",
+      "glyph_name": "uni099D",
+      "unicode": [
+        "U+099D"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 0.857
+    },
+    "uni099E": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([126, 46] vs [135, 48])",
+      "glyph_name": "uni099E",
+      "unicode": [
+        "U+099E"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.208
+    },
+    "uni099F": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([104] vs [105])",
+      "glyph_name": "uni099F",
+      "unicode": [
+        "U+099F"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09A0": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([53, 30] vs [55, 28])",
+      "glyph_name": "uni09A0",
+      "unicode": [
+        "U+09A0"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09A1": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([72] vs [78])",
+      "glyph_name": "uni09A1",
+      "unicode": [
+        "U+09A1"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09A2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([52] vs [57])",
+      "glyph_name": "uni09A2",
+      "unicode": [
+        "U+09A2"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09A3": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([91] vs [96])",
+      "glyph_name": "uni09A3",
+      "unicode": [
+        "U+09A3"
+      ],
+      "glyph_class": "partial_matra",
+      "headline_coverage": 0.655
+    },
+    "uni09A4": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "uni09A4",
+      "unicode": [
+        "U+09A4"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09A5": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([99] vs [106])",
+      "glyph_name": "uni09A5",
+      "unicode": [
+        "U+09A5"
+      ],
+      "glyph_class": "partial_matra",
+      "headline_coverage": 0.668
+    },
+    "uni09A6": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([50] vs [52])",
+      "glyph_name": "uni09A6",
+      "unicode": [
+        "U+09A6"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09A7": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([74, 17] vs [74, 18])",
+      "glyph_name": "uni09A7",
+      "unicode": [
+        "U+09A7"
+      ],
+      "glyph_class": "partial_matra",
+      "headline_coverage": 0.666
+    },
+    "uni09A8": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([55] vs [59])",
+      "glyph_name": "uni09A8",
+      "unicode": [
+        "U+09A8"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09AA": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([71, 17] vs [76, 17])",
+      "glyph_name": "uni09AA",
+      "unicode": [
+        "U+09AA"
+      ],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.548
+    },
+    "uni09AB": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([105] vs [99])",
+      "glyph_name": "uni09AB",
+      "unicode": [
+        "U+09AB"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09AC": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([35, 18] vs [36, 18])",
+      "glyph_name": "uni09AC",
+      "unicode": [
+        "U+09AC"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09AD": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 69] vs [6, 73])",
+      "glyph_name": "uni09AD",
+      "unicode": [
+        "U+09AD"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09AE": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "uni09AE",
+      "unicode": [
+        "U+09AE"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09AF": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "uni09AF",
+      "unicode": [
+        "U+09AF"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09B0": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([35, 18, 20] vs [36, 18, 20])",
+      "glyph_name": "uni09B0",
+      "unicode": [
+        "U+09B0"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09B2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([100] vs [107])",
+      "glyph_name": "uni09B2",
+      "unicode": [
+        "U+09B2"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09B6": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([97] vs [101])",
+      "glyph_name": "uni09B6",
+      "unicode": [
+        "U+09B6"
+      ],
+      "glyph_class": "partial_matra",
+      "headline_coverage": 0.601
+    },
+    "uni09B7": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 10)",
+      "glyph_name": "uni09B7",
+      "unicode": [
+        "U+09B7"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09B8": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([64, 26] vs [62, 17])",
+      "glyph_name": "uni09B8",
+      "unicode": [
+        "U+09B8"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "uni09B9": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([72] vs [76])",
+      "glyph_name": "uni09B9",
+      "unicode": [
+        "U+09B9"
+      ],
+      "glyph_class": "full_matra",
+      "headline_coverage": 0.904
+    },
+    "uni09BC": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "uni09BC",
+      "unicode": [
+        "U+09BC"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09BD": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([72] vs [75])",
+      "glyph_name": "uni09BD",
+      "unicode": [
+        "U+09BD"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.424
+    },
+    "uni09BE": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([45] vs [55])",
+      "glyph_name": "uni09BE",
+      "unicode": [
+        "U+09BE"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.68
+    },
+    "uni09BF": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([54] vs [57])",
+      "glyph_name": "uni09BF",
+      "unicode": [
+        "U+09BF"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.412
+    },
+    "uni09C0": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([95] vs [98])",
+      "glyph_name": "uni09C0",
+      "unicode": [
+        "U+09C0"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.435
+    },
+    "uni09C1": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([28, 18] vs [30, 17])",
+      "glyph_name": "uni09C1",
+      "unicode": [
+        "U+09C1"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09C2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([48] vs [47])",
+      "glyph_name": "uni09C2",
+      "unicode": [
+        "U+09C2"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09C3": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([19] vs [26])",
+      "glyph_name": "uni09C3",
+      "unicode": [
+        "U+09C3"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09C4": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([31] vs [30])",
+      "glyph_name": "uni09C4",
+      "unicode": [
+        "U+09C4"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09C7": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([48] vs [49])",
+      "glyph_name": "uni09C7",
+      "unicode": [
+        "U+09C7"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "uni09C8": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([89] vs [94])",
+      "glyph_name": "uni09C8",
+      "unicode": [
+        "U+09C8"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.978
+    },
+    "uni09CB": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([45, 48] vs [55, 49])",
+      "glyph_name": "uni09CB",
+      "unicode": [
+        "U+09CB"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.588
+    },
+    "uni09CC": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([90, 45] vs [94, 55])",
+      "glyph_name": "uni09CC",
+      "unicode": [
+        "U+09CC"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.569
+    },
+    "uni09CD": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "uni09CD",
+      "unicode": [
+        "U+09CD"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09CE": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([53, 18] vs [54, 17])",
+      "glyph_name": "uni09CE",
+      "unicode": [
+        "U+09CE"
+      ],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.49
+    },
+    "uni09D7": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([64] vs [77])",
+      "glyph_name": "uni09D7",
+      "unicode": [
+        "U+09D7"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.473
+    },
+    "uni09DC": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([72, 20] vs [79, 20])",
+      "glyph_name": "uni09DC",
+      "unicode": [
+        "U+09DC"
+      ],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "uni09DD": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([52, 20] vs [57, 20])",
+      "glyph_name": "uni09DD",
+      "unicode": [
+        "U+09DD"
+      ],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "uni09DF": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 6)",
+      "glyph_name": "uni09DF",
+      "unicode": [
+        "U+09DF"
+      ],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "uni09E0": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 12)",
+      "glyph_name": "uni09E0",
+      "unicode": [
+        "U+09E0"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.653
+    },
+    "uni09E1": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([214] vs [257])",
+      "glyph_name": "uni09E1",
+      "unicode": [
+        "U+09E1"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.279
+    },
+    "uni09E2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([93] vs [96])",
+      "glyph_name": "uni09E2",
+      "unicode": [
+        "U+09E2"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09E3": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([200] vs [214])",
+      "glyph_name": "uni09E3",
+      "unicode": [
+        "U+09E3"
+      ],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "uni09E6": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 24] vs [22, 26])",
+      "glyph_name": "uni09E6",
+      "unicode": [
+        "U+09E6"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni09E7": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([55] vs [54])",
+      "glyph_name": "uni09E7",
+      "unicode": [
+        "U+09E7"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.247
+    },
+    "uni09E8": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([51] vs [53])",
+      "glyph_name": "uni09E8",
+      "unicode": [
+        "U+09E8"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.211
+    },
+    "uni09E9": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([64] vs [62])",
+      "glyph_name": "uni09E9",
+      "unicode": [
+        "U+09E9"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni09EA": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([40, 20, 20] vs [44, 27, 23])",
+      "glyph_name": "uni09EA",
+      "unicode": [
+        "U+09EA"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.269
+    },
+    "uni09EB": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([44, 27] vs [53, 27])",
+      "glyph_name": "uni09EB",
+      "unicode": [
+        "U+09EB"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.05
+    },
+    "uni09EC": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([84] vs [95])",
+      "glyph_name": "uni09EC",
+      "unicode": [
+        "U+09EC"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.075
+    },
+    "uni09ED": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([48, 25] vs [53, 25])",
+      "glyph_name": "uni09ED",
+      "unicode": [
+        "U+09ED"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.206
+    },
+    "uni09EE": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([70, 27] vs [69, 27])",
+      "glyph_name": "uni09EE",
+      "unicode": [
+        "U+09EE"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.088
+    },
+    "uni09EF": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "uni09EF",
+      "unicode": [
+        "U+09EF"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.127
+    },
+    "uni09F0": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "uni09F0",
+      "unicode": [
+        "U+09F0"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 1.0
+    },
+    "uni09F1": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "uni09F1",
+      "unicode": [
+        "U+09F1"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 1.0
+    },
+    "uni0964": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([16] vs [23])",
+      "glyph_name": "uni0964",
+      "unicode": [
+        "U+0964"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.878
+    },
+    "uni0965": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 7)",
+      "glyph_name": "uni0965",
+      "unicode": [
+        "U+0965"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.449
+    },
+    "uni09F2": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "uni09F2",
+      "unicode": [
+        "U+09F2"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.274
+    },
+    "uni09F3": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([68, 3] vs [77, 3])",
+      "glyph_name": "uni09F3",
+      "unicode": [
+        "U+09F3"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.288
+    },
+    "uni09F4": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([11] vs [17])",
+      "glyph_name": "uni09F4",
+      "unicode": [
+        "U+09F4"
+      ],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.0
+    },
+    "uni09F5": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([44] vs [55])",
+      "glyph_name": "uni09F5",
+      "unicode": [
+        "U+09F5"
+      ],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "uni09F6": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([41] vs [46])",
+      "glyph_name": "uni09F6",
+      "unicode": [
+        "U+09F6"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni09F7": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "uni09F7",
+      "unicode": [
+        "U+09F7"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.317
+    },
+    "uni09F8": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([72] vs [75])",
+      "glyph_name": "uni09F8",
+      "unicode": [
+        "U+09F8"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.332
+    },
+    "uni09F9": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 18] vs [20, 23])",
+      "glyph_name": "uni09F9",
+      "unicode": [
+        "U+09F9"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "uni09FA": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([56, 14] vs [62, 14])",
+      "glyph_name": "uni09FA",
+      "unicode": [
+        "U+09FA"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.279
+    },
+    "uni09FB": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([36] vs [39])",
+      "glyph_name": "uni09FB",
+      "unicode": [
+        "U+09FB"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "bn.raphala": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([41] vs [46])",
+      "glyph_name": "bn.raphala",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.0
+    },
+    "bn.baphala": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([26, 12] vs [29, 13])",
+      "glyph_name": "bn.baphala",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.0
+    },
+    "bn.k.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 126] vs [6, 131])",
+      "glyph_name": "bn.k.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.kh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.kh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.471
+    },
+    "bn.g.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([138] vs [145])",
+      "glyph_name": "bn.g.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.677
+    },
+    "bn.gh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 4)",
+      "glyph_name": "bn.gh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ng.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([160, 18] vs [175, 21])",
+      "glyph_name": "bn.ng.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.648
+    },
+    "bn.c.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([93, 19] vs [93, 24])",
+      "glyph_name": "bn.c.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ch.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([134, 20] vs [146, 19])",
+      "glyph_name": "bn.ch.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.954
+    },
+    "bn.j.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([148] vs [169])",
+      "glyph_name": "bn.j.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.jh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.jh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.861
+    },
+    "bn.ny.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.ny.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.209
+    },
+    "bn.tt.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.tth.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([103, 30] vs [105, 25])",
+      "glyph_name": "bn.tth.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.dd.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([128] vs [134])",
+      "glyph_name": "bn.dd.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ddh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.ddh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.nn.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 1)",
+      "glyph_name": "bn.nn.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.551
+    },
+    "bn.t.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 85] vs [6, 88])",
+      "glyph_name": "bn.t.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.th.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.th.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.578
+    },
+    "bn.d.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([97] vs [89])",
+      "glyph_name": "bn.d.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.dh.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([118, 17] vs [125, 17])",
+      "glyph_name": "bn.dh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.617
+    },
+    "bn.n.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.n.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.p.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([117, 16] vs [113, 14])",
+      "glyph_name": "bn.p.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.549
+    },
+    "bn.ph.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([144] vs [146])",
+      "glyph_name": "bn.ph.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([69, 17] vs [75, 12])",
+      "glyph_name": "bn.b.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.bh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.bh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([91, 20] vs [106, 20])",
+      "glyph_name": "bn.m.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.y.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 10)",
+      "glyph_name": "bn.y.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.r.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 9)",
+      "glyph_name": "bn.r.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([155] vs [167])",
+      "glyph_name": "bn.l.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.sh.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([152] vs [161])",
+      "glyph_name": "bn.sh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.629
+    },
+    "bn.ss.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 16)",
+      "glyph_name": "bn.ss.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([100, 24] vs [27, 112])",
+      "glyph_name": "bn.s.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.h.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([117] vs [124])",
+      "glyph_name": "bn.h.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.908
+    },
+    "bn.asamir.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 7)",
+      "glyph_name": "bn.asamir.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.asamib.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 5)",
+      "glyph_name": "bn.asamib.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.rr.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([148] vs [142])",
+      "glyph_name": "bn.rr.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.rh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 1)",
+      "glyph_name": "bn.rh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ss.ra2": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 6)",
+      "glyph_name": "bn.k.ss.ra2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ny.g.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([147, 19, 45] vs [141, 17, 51])",
+      "glyph_name": "bn.ny.g.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.asamib.ra2": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 9)",
+      "glyph_name": "bn.asamib.ra2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([76, 12, 14] vs [80, 12, 10])",
+      "glyph_name": "bn.k.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.kh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 11)",
+      "glyph_name": "bn.kh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.472
+    },
+    "bn.g.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([100, 15] vs [106, 12])",
+      "glyph_name": "bn.g.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.696
+    },
+    "bn.gh.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([56, 27, 10] vs [58, 27, 13])",
+      "glyph_name": "bn.gh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ng.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([118, 17, 12] vs [131, 17, 15])",
+      "glyph_name": "bn.ng.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.443
+    },
+    "bn.c.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([60, 19, 11] vs [62, 23, 12])",
+      "glyph_name": "bn.c.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ch.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([109, 20, 12] vs [115, 18, 14])",
+      "glyph_name": "bn.ch.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.95
+    },
+    "bn.j.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([136, 15] vs [135, 13])",
+      "glyph_name": "bn.j.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.jh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 15)",
+      "glyph_name": "bn.jh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.857
+    },
+    "bn.ny.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([141, 46, 13] vs [144, 47, 13])",
+      "glyph_name": "bn.ny.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.209
+    },
+    "bn.tt.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([124, 12] vs [121, 13])",
+      "glyph_name": "bn.tt.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.tth.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([75, 30, 12] vs [75, 28, 13])",
+      "glyph_name": "bn.tth.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.dd.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.dd.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ddh.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([72, 12] vs [73, 13])",
+      "glyph_name": "bn.ddh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.nn.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([97, 13] vs [99, 11])",
+      "glyph_name": "bn.nn.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.662
+    },
+    "bn.t.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.t.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.th.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 26)",
+      "glyph_name": "bn.th.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.659
+    },
+    "bn.d.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([68, 10] vs [79, 9])",
+      "glyph_name": "bn.d.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.dh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 8)",
+      "glyph_name": "bn.dh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.841
+    },
+    "bn.n.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.n.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ph.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 4)",
+      "glyph_name": "bn.ph.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 7)",
+      "glyph_name": "bn.b.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.bh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.bh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([64, 17, 14] vs [74, 13, 17])",
+      "glyph_name": "bn.m.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.r.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (5 vs 6)",
+      "glyph_name": "bn.r.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([115, 13] vs [123, 11])",
+      "glyph_name": "bn.l.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.sh.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([107, 13] vs [123, 12])",
+      "glyph_name": "bn.sh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.559
+    },
+    "bn.ss.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([49, 9, 13, 10] vs [58, 7, 13, 11])",
+      "glyph_name": "bn.ss.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([72, 14, 13] vs [69, 14, 13])",
+      "glyph_name": "bn.s.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.h.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([87, 14, 18] vs [91, 12, 18])",
+      "glyph_name": "bn.h.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.asamir.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (5 vs 6)",
+      "glyph_name": "bn.asamir.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.asamib.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (5 vs 6)",
+      "glyph_name": "bn.asamib.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.rr.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 5)",
+      "glyph_name": "bn.rr.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.rh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 2)",
+      "glyph_name": "bn.rh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ka": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 12)",
+      "glyph_name": "bn.k.ka",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([150, 16] vs [175, 10])",
+      "glyph_name": "bn.k.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ta": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 4)",
+      "glyph_name": "bn.k.ta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.t.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.k.t.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.t.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 157, 16] vs [6, 159, 16])",
+      "glyph_name": "bn.k.t.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([106, 21] vs [16, 114])",
+      "glyph_name": "bn.k.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.k.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.k.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.tt.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([199, 16] vs [226, 10])",
+      "glyph_name": "bn.k.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ssa": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 5)",
+      "glyph_name": "bn.k.ssa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ss.nna": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([143, 14, 29] vs [13, 27, 135])",
+      "glyph_name": "bn.k.ss.nna",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ss.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 6)",
+      "glyph_name": "bn.k.ss.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ss.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 6)",
+      "glyph_name": "bn.k.ss.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.ss.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([114, 16, 27, 15] vs [126, 29, 13, 14])",
+      "glyph_name": "bn.k.ss.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.k.sa": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([65, 48, 14] vs [66, 52, 12])",
+      "glyph_name": "bn.k.sa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.g.ukaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([147] vs [142])",
+      "glyph_name": "bn.g.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.474
+    },
+    "bn.g.ga": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([121, 36] vs [121, 37])",
+      "glyph_name": "bn.g.ga",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.715
+    },
+    "bn.g.da": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([131, 4] vs [126, 3])",
+      "glyph_name": "bn.g.da",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.837
+    },
+    "bn.g.dha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.g.dha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.768
+    },
+    "bn.g.dh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 8)",
+      "glyph_name": "bn.g.dh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.768
+    },
+    "bn.g.dh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.g.dh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.772
+    },
+    "bn.g.nna": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.g.nna",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.691
+    },
+    "bn.g.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([121] vs [128])",
+      "glyph_name": "bn.g.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.672
+    },
+    "bn.g.ma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([103, 21] vs [101, 27])",
+      "glyph_name": "bn.g.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.777
+    },
+    "bn.g.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.g.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.693
+    },
+    "bn.gh.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([78, 27] vs [74, 34])",
+      "glyph_name": "bn.gh.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ng.ka": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([111, 11, 19] vs [12, 14, 116])",
+      "glyph_name": "bn.ng.ka",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ng.k.ta": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 6)",
+      "glyph_name": "bn.ng.k.ta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.955
+    },
+    "bn.ng.k.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.ng.k.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ng.k.ssa": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([208, 18, 30, 12] vs [18, 13, 29, 219])",
+      "glyph_name": "bn.ng.k.ssa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.966
+    },
+    "bn.ng.k.ss.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([242, 18, 30, 14] vs [260, 18, 26, 13])",
+      "glyph_name": "bn.ng.k.ss.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.966
+    },
+    "bn.ng.kha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([192, 18] vs [215, 18])",
+      "glyph_name": "bn.ng.kha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.609
+    },
+    "bn.ng.ga": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([113, 14] vs [110, 11])",
+      "glyph_name": "bn.ng.ga",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ng.gha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 8)",
+      "glyph_name": "bn.ng.gha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.935
+    },
+    "bn.ng.gh.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([133, 19, 30, 36, 2] vs [16, 28, 38, 40, 112])",
+      "glyph_name": "bn.ng.gh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.938
+    },
+    "bn.ng.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 8)",
+      "glyph_name": "bn.ng.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.93
+    },
+    "bn.c.ca": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([56, 14, 22, 19] vs [52, 10, 21, 26])",
+      "glyph_name": "bn.c.ca",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.c.cha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([88, 15, 22, 20] vs [96, 10, 19, 19])",
+      "glyph_name": "bn.c.cha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.986
+    },
+    "bn.c.ch.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([138, 14, 22, 20] vs [147, 10, 19, 19])",
+      "glyph_name": "bn.c.ch.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.988
+    },
+    "bn.c.ch.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([111, 15, 22, 20, 14] vs [127, 10, 19, 19, 14])",
+      "glyph_name": "bn.c.ch.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.986
+    },
+    "bn.c.nya": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([155, 22, 46] vs [156, 19, 44])",
+      "glyph_name": "bn.c.nya",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.c.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([92, 21] vs [90, 21])",
+      "glyph_name": "bn.c.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ng.ma2": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 8)",
+      "glyph_name": "bn.ng.ma2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.93
+    },
+    "bn.j.ja": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([146, 54] vs [153, 55])",
+      "glyph_name": "bn.j.ja",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.j.j.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([155, 56, 14] vs [164, 54, 15])",
+      "glyph_name": "bn.j.j.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.j.jha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([102, 53, 25] vs [107, 46, 15])",
+      "glyph_name": "bn.j.jha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.j.la": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([184] vs [183])",
+      "glyph_name": "bn.j.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.j.nya": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([93, 19, 45] vs [90, 17, 51])",
+      "glyph_name": "bn.j.nya",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.j.ma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([127, 34] vs [31, 120])",
+      "glyph_name": "bn.j.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ny.ca": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.ny.ca",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.342
+    },
+    "bn.c.ny.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 6)",
+      "glyph_name": "bn.c.ny.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.342
+    },
+    "bn.ny.cha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 5)",
+      "glyph_name": "bn.ny.cha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.629
+    },
+    "bn.ny.ja": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([165, 46] vs [161, 47])",
+      "glyph_name": "bn.ny.ja",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.511
+    },
+    "bn.ny.jha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([136, 52, 23, 15] vs [145, 45, 16, 13])",
+      "glyph_name": "bn.ny.jha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.229
+    },
+    "bn.ny.dha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 28)",
+      "glyph_name": "bn.ny.dha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.229
+    },
+    "bn.tt.tta": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.tt.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.tt.tt.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 9)",
+      "glyph_name": "bn.tt.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.tt.ma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([114, 53] vs [108, 47])",
+      "glyph_name": "bn.tt.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.dd.ga": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([168] vs [162])",
+      "glyph_name": "bn.dd.ga",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.853
+    },
+    "bn.dd.dda": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([79, 50] vs [88, 45])",
+      "glyph_name": "bn.dd.dda",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.dd.ma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([91, 35] vs [93, 35])",
+      "glyph_name": "bn.dd.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.rr.ga": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([168, 20] vs [162, 20])",
+      "glyph_name": "bn.rr.ga",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.853
+    },
+    "bn.nn.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([174] vs [178])",
+      "glyph_name": "bn.nn.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.652
+    },
+    "bn.nn.tt.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([229] vs [227])",
+      "glyph_name": "bn.nn.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.652
+    },
+    "bn.nn.ttha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([108, 27] vs [105, 26])",
+      "glyph_name": "bn.nn.ttha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.804
+    },
+    "bn.nn.tth.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 9)",
+      "glyph_name": "bn.nn.tth.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.804
+    },
+    "bn.nn.dda": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([145] vs [142])",
+      "glyph_name": "bn.nn.dda",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.409
+    },
+    "bn.nn.dd.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([194] vs [197])",
+      "glyph_name": "bn.nn.dd.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.426
+    },
+    "bn.nn.ddha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([121] vs [123])",
+      "glyph_name": "bn.nn.ddha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.648
+    },
+    "bn.nn.ddh.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([173] vs [172])",
+      "glyph_name": "bn.nn.ddh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.648
+    },
+    "bn.nn.nna": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([143] vs [138])",
+      "glyph_name": "bn.nn.nna",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.755
+    },
+    "bn.nn.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.nn.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.862
+    },
+    "bn.nn.na": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.nn.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.75
+    },
+    "bn.t.ta": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.t.ta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.t.t.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 6)",
+      "glyph_name": "bn.t.t.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.t.tha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([138] vs [151])",
+      "glyph_name": "bn.t.tha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.571
+    },
+    "bn.t.na": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.t.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.t.ma": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "bn.t.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.t.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 4)",
+      "glyph_name": "bn.t.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.ga": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([138] vs [134])",
+      "glyph_name": "bn.d.ga",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.857
+    },
+    "bn.d.gha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.d.gha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.da": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([79] vs [83])",
+      "glyph_name": "bn.d.da",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.d.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([129] vs [135])",
+      "glyph_name": "bn.d.d.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.d.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([94, 17] vs [95, 17])",
+      "glyph_name": "bn.d.d.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.dha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 69)",
+      "glyph_name": "bn.d.dha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.dh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 59)",
+      "glyph_name": "bn.d.dh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([88] vs [89])",
+      "glyph_name": "bn.d.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.bha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.d.bha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.bh.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([149] vs [132])",
+      "glyph_name": "bn.d.bh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.d.ma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([61, 27] vs [63, 29])",
+      "glyph_name": "bn.d.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.dh.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([115, 15] vs [117, 17])",
+      "glyph_name": "bn.dh.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.685
+    },
+    "bn.dh.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 11)",
+      "glyph_name": "bn.dh.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.813
+    },
+    "bn.n.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([145] vs [154])",
+      "glyph_name": "bn.n.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.tt.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([202] vs [203])",
+      "glyph_name": "bn.n.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.ttha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([87, 27] vs [82, 26])",
+      "glyph_name": "bn.n.ttha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.dda": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([101] vs [106])",
+      "glyph_name": "bn.n.dda",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.dd.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([149] vs [165])",
+      "glyph_name": "bn.n.dd.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.ta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([124] vs [118])",
+      "glyph_name": "bn.n.ta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.t.ukaar": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 3)",
+      "glyph_name": "bn.n.t.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.n.t.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([145] vs [135])",
+      "glyph_name": "bn.n.t.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.t.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.n.t.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.tha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([120] vs [119])",
+      "glyph_name": "bn.n.tha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.931
+    },
+    "bn.n.th.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([170] vs [175])",
+      "glyph_name": "bn.n.th.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.931
+    },
+    "bn.n.da": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([85] vs [82])",
+      "glyph_name": "bn.n.da",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.d.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 3)",
+      "glyph_name": "bn.n.d.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.d.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.n.d.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.dha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([111, 12] vs [112, 9])",
+      "glyph_name": "bn.n.dha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.dh.ba": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 9)",
+      "glyph_name": "bn.n.dh.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.dh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.n.dh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.na": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 7)",
+      "glyph_name": "bn.n.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.n.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.n.sa": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([95, 27] vs [103, 20])",
+      "glyph_name": "bn.n.sa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.p.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([159, 14] vs [171, 14])",
+      "glyph_name": "bn.p.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.653
+    },
+    "bn.p.ta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([124, 15] vs [128, 15])",
+      "glyph_name": "bn.p.ta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.614
+    },
+    "bn.p.t.ukaar": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.p.t.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.616
+    },
+    "bn.p.t.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([146, 15] vs [139, 15])",
+      "glyph_name": "bn.p.t.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.695
+    },
+    "bn.p.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([112, 14] vs [123, 14])",
+      "glyph_name": "bn.p.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.623
+    },
+    "bn.p.pa": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 7)",
+      "glyph_name": "bn.p.pa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.612
+    },
+    "bn.p.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 5)",
+      "glyph_name": "bn.p.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.665
+    },
+    "bn.p.la": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([149, 14] vs [172, 14])",
+      "glyph_name": "bn.p.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.651
+    },
+    "bn.p.sa": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([99, 26, 17] vs [107, 20, 15])",
+      "glyph_name": "bn.p.sa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ph.tta": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "bn.ph.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ph.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 3)",
+      "glyph_name": "bn.ph.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.ja": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([115, 10] vs [123, 13])",
+      "glyph_name": "bn.b.ja",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.jh.ba2": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 15)",
+      "glyph_name": "bn.jh.ba2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.857
+    },
+    "bn.b.dda": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([83, 9] vs [87, 9])",
+      "glyph_name": "bn.b.dda",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.ddha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([69, 9] vs [71, 7])",
+      "glyph_name": "bn.b.ddha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.da": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([60, 13] vs [63, 12])",
+      "glyph_name": "bn.b.da",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.d.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([97, 13] vs [111, 13])",
+      "glyph_name": "bn.b.d.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.dha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 34)",
+      "glyph_name": "bn.b.dha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.bha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([96, 18] vs [18, 93])",
+      "glyph_name": "bn.b.bha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.b.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 10)",
+      "glyph_name": "bn.b.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.bh.la": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 165] vs [6, 163])",
+      "glyph_name": "bn.bh.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.bh.ba2": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.bh.ba2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.bh.la2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 165] vs [6, 163])",
+      "glyph_name": "bn.bh.la2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.bha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([114, 17] vs [17, 113])",
+      "glyph_name": "bn.m.bha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.da": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([80, 20] vs [83, 19])",
+      "glyph_name": "bn.m.da",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.na": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.m.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.pa": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([112, 21, 16] vs [109, 19, 14])",
+      "glyph_name": "bn.m.pa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.743
+    },
+    "bn.m.p.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 5)",
+      "glyph_name": "bn.m.p.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.737
+    },
+    "bn.m.pha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([119, 21] vs [119, 15])",
+      "glyph_name": "bn.m.pha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.ph.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([153, 21] vs [159, 16])",
+      "glyph_name": "bn.m.ph.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.ba2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([64, 17, 14] vs [74, 17, 13])",
+      "glyph_name": "bn.m.ba2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.b.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.m.b.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.bha2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([114, 17] vs [17, 113])",
+      "glyph_name": "bn.m.bha2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.bh.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.m.bh.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.ma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([76, 25, 19, 4] vs [24, 16, 74, 6])",
+      "glyph_name": "bn.m.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.p.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.m.p.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.74
+    },
+    "bn.m.la": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([140, 20] vs [136, 17])",
+      "glyph_name": "bn.m.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.m.ra2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([91, 20] vs [106, 20])",
+      "glyph_name": "bn.m.ra2",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.ka": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([147, 18] vs [144, 15])",
+      "glyph_name": "bn.l.ka",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.ga": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 3)",
+      "glyph_name": "bn.l.ga",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.g.ukaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([220] vs [224])",
+      "glyph_name": "bn.l.g.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.l.gha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 6)",
+      "glyph_name": "bn.l.gha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([196] vs [198])",
+      "glyph_name": "bn.l.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.tt.ra": {
+      "level": "C2",
+      "reason": "c1_flag_rotation_mismatch",
+      "glyph_name": "bn.l.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.dda": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 5)",
+      "glyph_name": "bn.l.dda",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.dd.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 5)",
+      "glyph_name": "bn.l.dd.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.ddha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([141] vs [142])",
+      "glyph_name": "bn.l.ddha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.da": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 32)",
+      "glyph_name": "bn.l.da",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.bha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 143] vs [6, 145])",
+      "glyph_name": "bn.l.bha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.pa": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.l.pa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.pha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 6)",
+      "glyph_name": "bn.l.pha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.l.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 2)",
+      "glyph_name": "bn.l.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.l.ph.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([210] vs [211])",
+      "glyph_name": "bn.l.ph.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.sh.ukaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([145] vs [169])",
+      "glyph_name": "bn.sh.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.577
+    },
+    "bn.sh.ca": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.sh.ca",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.718
+    },
+    "bn.sh.cha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([149, 18] vs [159, 18])",
+      "glyph_name": "bn.sh.cha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.683
+    },
+    "bn.sh.ta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([146] vs [159])",
+      "glyph_name": "bn.sh.ta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.68
+    },
+    "bn.sh.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([135] vs [143])",
+      "glyph_name": "bn.sh.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.615
+    },
+    "bn.sh.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 12)",
+      "glyph_name": "bn.sh.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.731
+    },
+    "bn.sh.la": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([169] vs [185])",
+      "glyph_name": "bn.sh.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.618
+    },
+    "bn.ss.ka": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([101, 14, 18, 18] vs [102, 14, 17, 15])",
+      "glyph_name": "bn.ss.ka",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.965
+    },
+    "bn.ss.k.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([185, 14, 18] vs [164, 18, 14])",
+      "glyph_name": "bn.ss.k.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.994
+    },
+    "bn.ss.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([154, 16, 17] vs [149, 13, 12])",
+      "glyph_name": "bn.ss.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ss.tt.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 14)",
+      "glyph_name": "bn.ss.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ss.ttha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([89, 13, 27, 16] vs [83, 11, 26, 11])",
+      "glyph_name": "bn.ss.ttha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.919
+    },
+    "bn.ss.nna": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 5)",
+      "glyph_name": "bn.ss.nna",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.731
+    },
+    "bn.ss.pa": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([107, 18, 14, 18] vs [112, 14, 14, 17])",
+      "glyph_name": "bn.ss.pa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.735
+    },
+    "bn.ss.p.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (4 vs 5)",
+      "glyph_name": "bn.ss.p.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.733
+    },
+    "bn.ss.pha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([137, 14, 18] vs [13, 18, 140])",
+      "glyph_name": "bn.ss.pha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.ss.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (5 vs 4)",
+      "glyph_name": "bn.ss.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.99
+    },
+    "bn.ss.tt.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([174, 17, 12, 17] vs [169, 13, 12, 13])",
+      "glyph_name": "bn.ss.tt.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.ka": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([97, 14, 15] vs [96, 14, 15])",
+      "glyph_name": "bn.s.ka",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.k.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([157, 14] vs [159, 14])",
+      "glyph_name": "bn.s.k.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.kha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 27)",
+      "glyph_name": "bn.s.kha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.88
+    },
+    "bn.s.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([160, 17] vs [156, 17])",
+      "glyph_name": "bn.s.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.tt.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([210, 17] vs [202, 16])",
+      "glyph_name": "bn.s.tt.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.ta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([112, 14] vs [106, 14])",
+      "glyph_name": "bn.s.ta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.t.ukaar": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.s.t.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.s.t.ra": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 7)",
+      "glyph_name": "bn.s.t.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.t.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([136, 16, 14] vs [129, 14, 13])",
+      "glyph_name": "bn.s.t.ba",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.tha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([106, 16] vs [97, 14])",
+      "glyph_name": "bn.s.tha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.994
+    },
+    "bn.s.na": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 4)",
+      "glyph_name": "bn.s.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.pa": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([120, 19, 14] vs [117, 16, 14])",
+      "glyph_name": "bn.s.pa",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.748
+    },
+    "bn.s.p.ra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([154, 19, 14] vs [170, 16, 14])",
+      "glyph_name": "bn.s.p.ra",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.747
+    },
+    "bn.s.p.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 4)",
+      "glyph_name": "bn.s.p.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.748
+    },
+    "bn.s.pha": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 4)",
+      "glyph_name": "bn.s.pha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.ma": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 6)",
+      "glyph_name": "bn.s.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.s.la": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 5)",
+      "glyph_name": "bn.s.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.h.ukaar": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 2)",
+      "glyph_name": "bn.h.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.917
+    },
+    "bn.h.rikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([111] vs [116])",
+      "glyph_name": "bn.h.rikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.h.nna": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([123] vs [120])",
+      "glyph_name": "bn.h.nna",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.95
+    },
+    "bn.h.na": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([114] vs [117])",
+      "glyph_name": "bn.h.na",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.h.ma": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([115, 13, 32] vs [117, 34, 14])",
+      "glyph_name": "bn.h.ma",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 1.0
+    },
+    "bn.h.la": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([150] vs [157])",
+      "glyph_name": "bn.h.la",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.931
+    },
+    "bn.candrabindu.aakaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([14, 23, 45] vs [20, 29, 55])",
+      "glyph_name": "bn.candrabindu.aakaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.352
+    },
+    "bn.aakaar.alt": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "bn.aakaar.alt",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.candrabindu.alt": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "bn.candrabindu.alt",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.candrabindu.alt2": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "bn.candrabindu.alt2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.yaphala3": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([44] vs [55])",
+      "glyph_name": "bn.yaphala3",
+      "unicode": [],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "bn.yaphala.aakaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([83] vs [93])",
+      "glyph_name": "bn.yaphala.aakaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.877
+    },
+    "bn.ikaar.s": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([50] vs [55])",
+      "glyph_name": "bn.ikaar.s",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.463
+    },
+    "bn.ikaar.stta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([57] vs [61])",
+      "glyph_name": "bn.ikaar.stta",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.403
+    },
+    "bn.ikaar.l": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([58] vs [57])",
+      "glyph_name": "bn.ikaar.l",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.329
+    },
+    "bn.ikaar2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([54] vs [57])",
+      "glyph_name": "bn.ikaar2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.412
+    },
+    "bn.iikaar.histem": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([89] vs [85])",
+      "glyph_name": "bn.iikaar.histem",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.395
+    },
+    "bn.iikaar.ta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([101] vs [105])",
+      "glyph_name": "bn.iikaar.ta",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.434
+    },
+    "bn.reph.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([83, 26] vs [28, 82])",
+      "glyph_name": "bn.reph.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.435
+    },
+    "bn.reph.histem.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([70, 29] vs [24, 80])",
+      "glyph_name": "bn.reph.histem.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.395
+    },
+    "bn.initekaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([50] vs [55])",
+      "glyph_name": "bn.initekaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.448
+    },
+    "bn.initaikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([97] vs [101])",
+      "glyph_name": "bn.initaikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.407
+    },
+    "bn.aikaar.alt": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([90] vs [93])",
+      "glyph_name": "bn.aikaar.alt",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.initekaar2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([52] vs [58])",
+      "glyph_name": "bn.initekaar2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.494
+    },
+    "bn.initaikaar2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([89] vs [104])",
+      "glyph_name": "bn.initaikaar2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.44
+    },
+    "bn.initekaar.alt": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([49] vs [46])",
+      "glyph_name": "bn.initekaar.alt",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.426
+    },
+    "bn.initaikaar.alt": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([85] vs [96])",
+      "glyph_name": "bn.initaikaar.alt",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.ekaar.alt": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([50] vs [45])",
+      "glyph_name": "bn.ekaar.alt",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.ekaar2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([48] vs [49])",
+      "glyph_name": "bn.ekaar2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.aikaar2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([90] vs [94])",
+      "glyph_name": "bn.aikaar2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.924
+    },
+    "bn.ukaar2": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (2 vs 3)",
+      "glyph_name": "bn.ukaar2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.768
+    },
+    "bn.uukaar2": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([6, 43] vs [6, 49])",
+      "glyph_name": "bn.uukaar2",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.724
+    },
+    "bn.ukaar.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([38, 18] vs [39, 17])",
+      "glyph_name": "bn.ukaar.tta",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([55] vs [58])",
+      "glyph_name": "bn.uukaar.tta",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([30] vs [37])",
+      "glyph_name": "bn.rikaar.tta",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([37, 18] vs [36, 17])",
+      "glyph_name": "bn.ukaar.ba",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([45] vs [50])",
+      "glyph_name": "bn.uukaar.ba",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.ba": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([19] vs [26])",
+      "glyph_name": "bn.rikaar.ba",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.ja": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([30, 18] vs [33, 17])",
+      "glyph_name": "bn.ukaar.ja",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.ja": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([51] vs [54])",
+      "glyph_name": "bn.uukaar.ja",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.ja": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([23] vs [33])",
+      "glyph_name": "bn.rikaar.ja",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.tta.med": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([39, 18] vs [42, 17])",
+      "glyph_name": "bn.ukaar.tta.med",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.tta.med": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([55] vs [58])",
+      "glyph_name": "bn.uukaar.tta.med",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.tta.med": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([30] vs [37])",
+      "glyph_name": "bn.rikaar.tta.med",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.ba.med": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([35, 18] vs [36, 17])",
+      "glyph_name": "bn.ukaar.ba.med",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.ba.med": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([45] vs [50])",
+      "glyph_name": "bn.uukaar.ba.med",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.ba.med": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([19] vs [26])",
+      "glyph_name": "bn.rikaar.ba.med",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.ba.short": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([35, 18] vs [36, 17])",
+      "glyph_name": "bn.ukaar.ba.short",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.ba.short": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([45] vs [50])",
+      "glyph_name": "bn.uukaar.ba.short",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.ba.short": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([19] vs [26])",
+      "glyph_name": "bn.rikaar.ba.short",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.ha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([39, 18] vs [40, 17])",
+      "glyph_name": "bn.ukaar.ha",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.ha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([52] vs [61])",
+      "glyph_name": "bn.uukaar.ha",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.ha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([30] vs [37])",
+      "glyph_name": "bn.rikaar.ha",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.ta.short": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([39, 18] vs [42, 17])",
+      "glyph_name": "bn.ukaar.ta.short",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.ta.short": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([55] vs [58])",
+      "glyph_name": "bn.uukaar.ta.short",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rikaar.ta.short": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([30] vs [37])",
+      "glyph_name": "bn.rikaar.ta.short",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.rra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([24, 18] vs [25, 17])",
+      "glyph_name": "bn.ukaar.rra",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.rra": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([51] vs [54])",
+      "glyph_name": "bn.uukaar.rra",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.ukaar.yya": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([40, 18] vs [40, 17])",
+      "glyph_name": "bn.ukaar.yya",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.uukaar.yya": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([50] vs [58])",
+      "glyph_name": "bn.uukaar.yya",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.hasanta.ha": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "bn.hasanta.ha",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.0
+    },
+    "bn.hasanta.tta": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "bn.hasanta.tta",
+      "unicode": [],
+      "glyph_class": "conjunct",
+      "headline_coverage": 0.0
+    },
+    "bn.candrabindu.ttha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([14, 23] vs [20, 29])",
+      "glyph_name": "bn.candrabindu.ttha",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.candrabindu.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([14, 23] vs [20, 29])",
+      "glyph_name": "bn.candrabindu.tta",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.reph.histem": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([19] vs [26])",
+      "glyph_name": "bn.reph.histem",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.reph.tta": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([17] vs [16])",
+      "glyph_name": "bn.reph.tta",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.0
+    },
+    "bn.rra.alt": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([70, 20] vs [81, 20])",
+      "glyph_name": "bn.rra.alt",
+      "unicode": [],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "bn.rha.alt": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([55, 20] vs [20, 51])",
+      "glyph_name": "bn.rha.alt",
+      "unicode": [],
+      "glyph_class": "full_matra",
+      "headline_coverage": 1.0
+    },
+    "bn.yya.ukaar": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 6)",
+      "glyph_name": "bn.yya.ukaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.nn.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([134, 32] vs [136, 34])",
+      "glyph_name": "bn.nn.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.779
+    },
+    "bn.initekaar.sha": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([144] vs [162])",
+      "glyph_name": "bn.initekaar.sha",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.506
+    },
+    "bn.ss.tth.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([111, 29, 21, 17, 13, 28, 14] vs [109, 23, 18, 17, 12, 30, 11])",
+      "glyph_name": "bn.ss.tth.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.958
+    },
+    "bn.tt.ikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([94, 14, 31] vs [97, 14, 30])",
+      "glyph_name": "bn.tt.ikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.s.tt.ikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([146, 18, 32, 17] vs [152, 17, 34, 16])",
+      "glyph_name": "bn.s.tt.ikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.tt.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([123, 33] vs [130, 32])",
+      "glyph_name": "bn.tt.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.ss.tt.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([165, 33, 16, 16] vs [161, 32, 13, 12])",
+      "glyph_name": "bn.ss.tt.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.ss.tt.ikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([139, 17, 38, 16, 17] vs [131, 17, 37, 13, 12])",
+      "glyph_name": "bn.ss.tt.ikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.ss.tt.r.ikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([180, 17, 38, 16, 16] vs [179, 14, 37, 13, 12])",
+      "glyph_name": "bn.ss.tt.r.ikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 1.0
+    },
+    "bn.kh.iikaar": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 44)",
+      "glyph_name": "bn.kh.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.442
+    },
+    "bn.g.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([99] vs [93])",
+      "glyph_name": "bn.g.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.666
+    },
+    "bn.th.iikaar": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (1 vs 62)",
+      "glyph_name": "bn.th.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.638
+    },
+    "bn.p.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([71, 17] vs [77, 17])",
+      "glyph_name": "bn.p.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.521
+    },
+    "bn.sh.iikaar": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([97] vs [102])",
+      "glyph_name": "bn.sh.iikaar",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.576
+    },
+    "bn.zero.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 24] vs [22, 26])",
+      "glyph_name": "bn.zero.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.0
+    },
+    "bn.one.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([55] vs [54])",
+      "glyph_name": "bn.one.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.247
+    },
+    "bn.two.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([51] vs [53])",
+      "glyph_name": "bn.two.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.211
+    },
+    "bn.three.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([64] vs [62])",
+      "glyph_name": "bn.three.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.0
+    },
+    "bn.four.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([40, 20, 20] vs [44, 27, 23])",
+      "glyph_name": "bn.four.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.269
+    },
+    "bn.five.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([44, 27] vs [53, 27])",
+      "glyph_name": "bn.five.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.05
+    },
+    "bn.six.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([84] vs [95])",
+      "glyph_name": "bn.six.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.075
+    },
+    "bn.seven.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([48, 25] vs [53, 25])",
+      "glyph_name": "bn.seven.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.206
+    },
+    "bn.eight.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([70, 27] vs [69, 27])",
+      "glyph_name": "bn.eight.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.088
+    },
+    "bn.nine.tab": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([85] vs [93])",
+      "glyph_name": "bn.nine.tab",
+      "unicode": [],
+      "glyph_class": "open_aperture",
+      "headline_coverage": 0.127
+    },
+    "ltn.space": {
+      "level": "C0",
+      "reason": "empty_glyph",
+      "glyph_name": "ltn.space",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "ltn.hyphen": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([12] vs [14])",
+      "glyph_name": "ltn.hyphen",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "ltn.emdash": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([10] vs [17])",
+      "glyph_name": "ltn.emdash",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "ltn.endash": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([11] vs [14])",
+      "glyph_name": "ltn.endash",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "ltn.question": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([58, 20] vs [59, 20])",
+      "glyph_name": "ltn.question",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.595
+    },
+    "ltn.colon": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "ltn.colon",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "ltn.semicolon": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([20, 25] vs [20, 30])",
+      "glyph_name": "ltn.semicolon",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.0
+    },
+    "ltn.exclam": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([14, 20] vs [20, 20])",
+      "glyph_name": "ltn.exclam",
+      "unicode": [],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.914
+    },
+    "bn.h.ukaar.alt": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([107, 18] vs [108, 17])",
+      "glyph_name": "bn.h.ukaar.alt",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.904
+    },
+    "bn.reph.iikaar.histem": {
+      "level": "C2",
+      "reason": "point_counts_mismatch ([69, 29] vs [72, 28])",
+      "glyph_name": "bn.reph.iikaar.histem",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.395
+    },
+    "bn.aumark.candrabindu": {
+      "level": "C2",
+      "reason": "contour_count_mismatch (3 vs 2)",
+      "glyph_name": "bn.aumark.candrabindu",
+      "unicode": [],
+      "glyph_class": "mark",
+      "headline_coverage": 0.448
+    },
+    "uni2B24": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "uni2B24",
+      "unicode": [
+        "U+2B24"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.791
+    },
+    "filledbox": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "filledbox",
+      "unicode": [
+        "U+25A0"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.122
+    },
+    "uni25A1": {
+      "level": "C0",
+      "reason": "direct_point_and_flag_match",
+      "glyph_name": "uni25A1",
+      "unicode": [
+        "U+25A1"
+      ],
+      "glyph_class": "latin_digits",
+      "headline_coverage": 0.122
+    }
+  }
+}
